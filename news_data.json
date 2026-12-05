@@ -1,6 +1,215 @@
 {
-  "updated_at": "2026-12-04 12:37:28",
+  "updated_at": "2026-12-05 05:45:00",
   "articles": [
+    {
+      "id": "c2c836417393",
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "link": "https://bspicesim.com/",
+      "summary": "\nArticle URL: https://bspicesim.com/\nComments URL: https://news.ycombinator.com/item?id=50770393\nPoints: 4\n# Comments: 0\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-05 04:52:49",
+      "timestamp": 1796446369
+    },
+    {
+      "id": "9db7412199e9",
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "link": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "summary": "\nArticle URL: https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f\nComments URL: https://news.ycombinator.com/item?id=50770294\nPoints: 13\n# Comments: 1\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-05 04:34:53",
+      "timestamp": 1796445293
+    },
+    {
+      "id": "500422c9b065",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "summary": "\nhttps://github.com/openai/math/tree/main/preprints/Exotic-fo...\n\nComments URL: https://news.ycombinator.com/item?id=50769342\nPoints: 135\n# Comments: 78\n",
+      "source": "Hacker News",
+      "category": "product",
+      "lang": "en",
+      "published": "2026-12-05 01:56:13",
+      "timestamp": 1796435773
+    },
+    {
+      "id": "7525ae223b2e",
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "link": "https://tinybrowser.ericc.ch/",
+      "summary": "\nArticle URL: https://tinybrowser.ericc.ch/\nComments URL: https://news.ycombinator.com/item?id=50769304\nPoints: 72\n# Comments: 38\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-05 01:48:41",
+      "timestamp": 1796435321
+    },
+    {
+      "id": "477ca27b34ad",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "link": "https://andonlabs.com/evals/mmm-bench",
+      "summary": "\nArticle URL: https://andonlabs.com/evals/mmm-bench\nComments URL: https://news.ycombinator.com/item?id=50769052\nPoints: 43\n# Comments: 27\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-05 01:02:50",
+      "timestamp": 1796432570
+    },
+    {
+      "id": "59f6f3d4efc9",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "link": "https://echo.ls/dots-cwc/",
+      "summary": "\nArticle URL: https://echo.ls/dots-cwc/\nComments URL: https://news.ycombinator.com/item?id=50768834\nPoints: 388\n# Comments: 164\n",
+      "source": "Hacker News",
+      "category": "product",
+      "lang": "en",
+      "published": "2026-12-05 00:32:42",
+      "timestamp": 1796430762
+    },
+    {
+      "id": "80c13d22ee86",
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "summary": "\nArticle URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys\nComments URL: https://news.ycombinator.com/item?id=50767789\nPoints: 197\n# Comments: 80\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-04 22:28:51",
+      "timestamp": 1796423331
+    },
+    {
+      "id": "c93cbac4e56f",
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+      "summary": "\nArticle URL: https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645\nComments URL: https://news.ycombinator.com/item?id=50767641\nPoints: 171\n# Comments: 116\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-04 22:12:40",
+      "timestamp": 1796422360
+    },
+    {
+      "id": "27c5d95d29ef",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "summary": "\nhttps://archive.ph/vNsW4\n\nComments URL: https://news.ycombinator.com/item?id=50767519\nPoints: 128\n# Comments: 17\n",
+      "source": "Hacker News",
+      "category": "product",
+      "lang": "en",
+      "published": "2026-12-04 22:01:24",
+      "timestamp": 1796421684
+    },
+    {
+      "id": "f2621a12c078",
+      "title": "I just heard from a reliable source that ECC P-256 was broken",
+      "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "summary": "\nArticle URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html\nComments URL: https://news.ycombinator.com/item?id=50767100\nPoints: 362\n# Comments: 167\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-04 21:25:29",
+      "timestamp": 1796419529
+    },
+    {
+      "id": "acfa22eb1205",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "summary": "\nArticle URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\nComments URL: https://news.ycombinator.com/item?id=50765700\nPoints: 161\n# Comments: 76\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-04 19:32:35",
+      "timestamp": 1796412755
+    },
+    {
+      "id": "b4c1eeca937f",
+      "title": "Rust (game) is being rewritten in C#",
+      "link": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+      "summary": "\nArticle URL: https://rust.facepunch.com/news/skin-deep#RustEngine\nComments URL: https://news.ycombinator.com/item?id=50765213\nPoints: 101\n# Comments: 122\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-04 18:57:46",
+      "timestamp": 1796410666
+    },
+    {
+      "id": "55206df48775",
+      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+      "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+      "summary": "\nArticle URL: https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/\nComments URL: https://news.ycombinator.com/item?id=50764816\nPoints: 135\n# Comments: 26\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-04 18:28:08",
+      "timestamp": 1796408888
+    },
+    {
+      "id": "7dc488fb044b",
+      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+      "summary": "\nArticle URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/\nComments URL: https://news.ycombinator.com/item?id=50764602\nPoints: 202\n# Comments: 119\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-04 18:12:51",
+      "timestamp": 1796407971
+    },
+    {
+      "id": "fe48b5635727",
+      "title": "Open Source Volumetric Capture",
+      "link": "https://ritmps.github.io/chumps/",
+      "summary": "\nArticle URL: https://ritmps.github.io/chumps/\nComments URL: https://news.ycombinator.com/item?id=50764457\nPoints: 145\n# Comments: 1\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-04 18:01:59",
+      "timestamp": 1796407319
+    },
+    {
+      "id": "1da773304d0e",
+      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+      "link": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+      "summary": "\nhttps://oaklandside.org/2026/06/15/pratum-eviction-occult-bo...https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e...\n\nComments URL: https://news.ycombinator.com/item?id=50764364\nPoints: 230\n# Comments: 69\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-04 17:56:12",
+      "timestamp": 1796406972
+    },
+    {
+      "id": "c5cf93b85d35",
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "link": "https://blesswrong.com",
+      "summary": "\nArticle URL: https://blesswrong.com\nComments URL: https://news.ycombinator.com/item?id=50764235\nPoints: 432\n# Comments: 327\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-04 17:48:54",
+      "timestamp": 1796406534
+    },
+    {
+      "id": "35898110e977",
+      "title": "The spectrum between coding and vibe coding",
+      "link": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "summary": "\nArticle URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026\nComments URL: https://news.ycombinator.com/item?id=50763084\nPoints: 176\n# Comments: 106\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-04 16:33:53",
+      "timestamp": 1796402033
+    },
+    {
+      "id": "92e9817a4bfe",
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "link": "https://github.com/weavon/weavon",
+      "summary": "\nHi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust.Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports al",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-04 16:03:19",
+      "timestamp": 1796400199
+    },
     {
       "id": "863a88636730",
       "title": "本周看什么 | 最近值得一看的 9 部作品",
@@ -11,50 +220,6 @@
       "lang": "zh",
       "published": "2026-12-04 18:39:05",
       "timestamp": 1796380745
-    },
-    {
-      "id": "e157678c1bff",
-      "title": "An OS with no threads: The Actor Model",
-      "link": "https://www.timdbg.com/posts/dbgos-actor-model/",
-      "summary": "\nArticle URL: https://www.timdbg.com/posts/dbgos-actor-model/\nComments URL: https://news.ycombinator.com/item?id=50758542\nPoints: 79\n# Comments: 24\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-04 09:34:13",
-      "timestamp": 1796376853
-    },
-    {
-      "id": "8f87000bc23d",
-      "title": "How I almost found the eMudhra d=4 Private Key",
-      "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-      "summary": "\nArticle URL: https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html\nComments URL: https://news.ycombinator.com/item?id=50758376\nPoints: 142\n# Comments: 28\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-04 09:15:31",
-      "timestamp": 1796375731
-    },
-    {
-      "id": "2f1085d57bd4",
-      "title": "Avoiding embarrassment is getting expensive",
-      "link": "https://tornikeo.com/avoiding-embarrassment/",
-      "summary": "\nArticle URL: https://tornikeo.com/avoiding-embarrassment/\nComments URL: https://news.ycombinator.com/item?id=50757548\nPoints: 136\n# Comments: 82\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-04 07:29:18",
-      "timestamp": 1796369358
-    },
-    {
-      "id": "2896195bba26",
-      "title": "Intellectual Debt After Generative AI",
-      "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "summary": "\nArticle URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/\nComments URL: https://news.ycombinator.com/item?id=50757517\nPoints: 212\n# Comments: 189\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-04 07:24:44",
-      "timestamp": 1796369084
     },
     {
       "id": "e6797f7137f8",
@@ -79,17 +244,6 @@
       "timestamp": 1796366267
     },
     {
-      "id": "ac59dc97926c",
-      "title": "Future of Software Is Open Source",
-      "link": "https://bexx.io/post/future-of-software-is-open-source/",
-      "summary": "\nArticle URL: https://bexx.io/post/future-of-software-is-open-source/\nComments URL: https://news.ycombinator.com/item?id=50757204\nPoints: 125\n# Comments: 84\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-04 06:34:56",
-      "timestamp": 1796366096
-    },
-    {
       "id": "5041d00fbcc7",
       "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
       "link": "https://www.qbitai.com/2026/12/514978.html",
@@ -110,50 +264,6 @@
       "lang": "zh",
       "published": "2026-12-04 06:24:02",
       "timestamp": 1796365442
-    },
-    {
-      "id": "880efc864715",
-      "title": "Keeping HTTPS Connections Safe in Chrome",
-      "link": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "summary": "\nArticle URL: https://blog.google/security/keeping-https-connections-safe-in-chrome/\nComments URL: https://news.ycombinator.com/item?id=50756729\nPoints: 302\n# Comments: 167\n",
-      "source": "Hacker News",
-      "category": "product",
-      "lang": "en",
-      "published": "2026-12-04 05:16:56",
-      "timestamp": 1796361416
-    },
-    {
-      "id": "f0ccdc6365a4",
-      "title": "Plain Text Accounting",
-      "link": "https://plaintextaccounting.org/",
-      "summary": "\nArticle URL: https://plaintextaccounting.org/\nComments URL: https://news.ycombinator.com/item?id=50756452\nPoints: 42\n# Comments: 6\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-04 04:29:23",
-      "timestamp": 1796358563
-    },
-    {
-      "id": "14f8611777c4",
-      "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
-      "link": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
-      "summary": "\nArticle URL: https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10\nComments URL: https://news.ycombinator.com/item?id=50756380\nPoints: 104\n# Comments: 4\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-04 04:17:06",
-      "timestamp": 1796357826
-    },
-    {
-      "id": "86d1e95d5748",
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "summary": "\nArticle URL: https://futurism.com/artificial-intelligence/openai-financial-trouble\nComments URL: https://news.ycombinator.com/item?id=50756365\nPoints: 262\n# Comments: 219\n",
-      "source": "Hacker News",
-      "category": "product",
-      "lang": "en",
-      "published": "2026-12-04 04:14:12",
-      "timestamp": 1796357652
     },
     {
       "id": "e8c91b1125c1",
@@ -189,28 +299,6 @@
       "timestamp": 1796353579
     },
     {
-      "id": "d4b4dac4d085",
-      "title": "Qwen4-35B-A3B",
-      "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "summary": "\nhttps://artificialanalysis.ai/models/qwen4-35b-a3b\n\nComments URL: https://news.ycombinator.com/item?id=50755448\nPoints: 774\n# Comments: 175\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-04 02:12:12",
-      "timestamp": 1796350332
-    },
-    {
-      "id": "e92dc085c3ad",
-      "title": "Am I a developer or just a good Googler? (2013)",
-      "link": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
-      "summary": "\nArticle URL: https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler\nComments URL: https://news.ycombinator.com/item?id=50755297\nPoints: 112\n# Comments: 51\n",
-      "source": "Hacker News",
-      "category": "product",
-      "lang": "en",
-      "published": "2026-12-04 01:49:01",
-      "timestamp": 1796348941
-    },
-    {
       "id": "9da1b7780fab",
       "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
       "link": "https://www.qbitai.com/2026/12/514888.html",
@@ -222,17 +310,6 @@
       "timestamp": 1796348384
     },
     {
-      "id": "f5ff5d4c920b",
-      "title": "I quit big tech to build with AI",
-      "link": "https://drawsolve.com/blog/building-with-ai",
-      "summary": "\nAuthor here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent determin",
-      "source": "Hacker News",
-      "category": "product",
-      "lang": "en",
-      "published": "2026-12-04 00:55:48",
-      "timestamp": 1796345748
-    },
-    {
       "id": "6475061fffb4",
       "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
       "link": "https://sspai.com/post/119998",
@@ -242,94 +319,6 @@
       "lang": "zh",
       "published": "2026-12-04 08:30:36",
       "timestamp": 1796344236
-    },
-    {
-      "id": "790a19803767",
-      "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
-      "link": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
-      "summary": "\nhttps://www.reuters.com/world/china/us-senators-grill-nvidia...https://www.nytimes.com/2026/12/03/business/jensen-huang-sec..., https://archive.ph/6Yopp\n\nComments URL: https://news.ycombinator.com/item?id=50753804\nPoints: 251\n# Comments: 706\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-03 23:09:47",
-      "timestamp": 1796339387
-    },
-    {
-      "id": "f4b76044cd00",
-      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
-      "link": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
-      "summary": "\nArticle URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/\nComments URL: https://news.ycombinator.com/item?id=50752861\nPoints: 324\n# Comments: 230\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-03 21:41:18",
-      "timestamp": 1796334078
-    },
-    {
-      "id": "bffc4ffc4e17",
-      "title": "Honeypots that hack the hacking agent back",
-      "link": "https://github.com/NebuSec/ArtexPot",
-      "summary": "\nArticle URL: https://github.com/NebuSec/ArtexPot\nComments URL: https://news.ycombinator.com/item?id=50752625\nPoints: 111\n# Comments: 29\n",
-      "source": "Hacker News",
-      "category": "product",
-      "lang": "en",
-      "published": "2026-12-03 21:20:34",
-      "timestamp": 1796332834
-    },
-    {
-      "id": "4a97cb9476ec",
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "summary": "\nArticle URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090\nComments URL: https://news.ycombinator.com/item?id=50751970\nPoints: 351\n# Comments: 84\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-03 20:30:54",
-      "timestamp": 1796329854
-    },
-    {
-      "id": "1eb7551a3e6e",
-      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
-      "link": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
-      "summary": "\nArticle URL: https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901\nComments URL: https://news.ycombinator.com/item?id=50751763\nPoints: 173\n# Comments: 70\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-03 20:15:19",
-      "timestamp": 1796328919
-    },
-    {
-      "id": "8f7fbf6fc89f",
-      "title": "Flux 3.1 Image",
-      "link": "https://bfl.ai/blog/flux-3-1",
-      "summary": "\nArticle URL: https://bfl.ai/blog/flux-3-1\nComments URL: https://news.ycombinator.com/item?id=50750293\nPoints: 164\n# Comments: 51\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-03 18:30:20",
-      "timestamp": 1796322620
-    },
-    {
-      "id": "34c381369250",
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "link": "https://tailscale.com/blog/pqc-key-exchange",
-      "summary": "\nArticle URL: https://tailscale.com/blog/pqc-key-exchange\nComments URL: https://news.ycombinator.com/item?id=50750276\nPoints: 451\n# Comments: 83\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-03 18:29:02",
-      "timestamp": 1796322542
-    },
-    {
-      "id": "e709a5b7a9cb",
-      "title": "Prelude 9B open European model",
-      "link": "https://openeurollm.eu/blog/prelude-announcement",
-      "summary": "\nArticle URL: https://openeurollm.eu/blog/prelude-announcement\nComments URL: https://news.ycombinator.com/item?id=50749376\nPoints: 918\n# Comments: 235\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-03 17:32:51",
-      "timestamp": 1796319171
     },
     {
       "id": "cce70b016394",
