@@ -1,49 +1,236 @@
 {
-  "updated_at": "2026-12-12 13:25:33",
+  "updated_at": "2026-12-13 11:20:53",
   "articles": [
     {
-      "id": "60b24f9cd371",
-      "title": "Majority of proposed data centres in Texas do not have customers",
-      "link": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
-      "summary": "\nArticle URL: https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914\nComments URL: https://news.ycombinator.com/item?id=50864702\nPoints: 24\n# Comments: 4\n",
+      "id": "556e33dc9466",
+      "title": "Ace Music V1 Flash: Local open weight text to song",
+      "link": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "summary": "\nArticle URL: https://github.com/ACE-Music/ACE-Music-V1-Flash\nComments URL: https://news.ycombinator.com/item?id=50874344\nPoints: 19\n# Comments: 13\n",
       "source": "Hacker News",
       "category": "tool",
       "lang": "en",
-      "published": "2026-12-12 11:27:47",
-      "timestamp": 1797074867
+      "published": "2026-12-13 09:30:38",
+      "timestamp": 1797154238
     },
     {
-      "id": "294fc167fccc",
-      "title": "Show HN: Building a Peer to Peer \"Internet\"",
-      "link": "https://github.com/plainprince/pwb",
-      "summary": "\nArticle URL: https://github.com/plainprince/pwb\nComments URL: https://news.ycombinator.com/item?id=50864434\nPoints: 34\n# Comments: 17\n",
+      "id": "99d859b208cf",
+      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+      "link": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+      "summary": "\nArticle URL: https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html\nComments URL: https://news.ycombinator.com/item?id=50874099\nPoints: 11\n# Comments: 0\n",
       "source": "Hacker News",
       "category": "tool",
       "lang": "en",
-      "published": "2026-12-12 10:35:10",
-      "timestamp": 1797071710
+      "published": "2026-12-13 08:54:24",
+      "timestamp": 1797152064
     },
     {
-      "id": "69d47e5858d2",
-      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
-      "link": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
-      "summary": "\nArticle URL: https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/\nComments URL: https://news.ycombinator.com/item?id=50864368\nPoints: 22\n# Comments: 10\n",
+      "id": "0175e67a5770",
+      "title": "Oxford Handbooks",
+      "link": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
+      "summary": "\nArticle URL: https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk\nComments URL: https://news.ycombinator.com/item?id=50873458\nPoints: 39\n# Comments: 15\n",
       "source": "Hacker News",
       "category": "tool",
       "lang": "en",
-      "published": "2026-12-12 10:20:18",
-      "timestamp": 1797070818
+      "published": "2026-12-13 06:54:47",
+      "timestamp": 1797144887
     },
     {
-      "id": "650d012b6bfa",
-      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-      "link": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-      "summary": "\nArticle URL: https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups\nComments URL: https://news.ycombinator.com/item?id=50864336\nPoints: 46\n# Comments: 27\n",
+      "id": "c8db003588de",
+      "title": "Memory safe C and C++, checked at compile time",
+      "link": "https://safe-c-project.github.io/",
+      "summary": "\nArticle URL: https://safe-c-project.github.io/\nComments URL: https://news.ycombinator.com/item?id=50873078\nPoints: 169\n# Comments: 81\n",
       "source": "Hacker News",
       "category": "tool",
       "lang": "en",
-      "published": "2026-12-12 10:14:16",
-      "timestamp": 1797070456
+      "published": "2026-12-13 05:21:47",
+      "timestamp": 1797139307
+    },
+    {
+      "id": "1b63009f0f27",
+      "title": "OriDomi – fold the DOM like paper",
+      "link": "https://oridomi.dmotz.net/",
+      "summary": "\nArticle URL: https://oridomi.dmotz.net/\nComments URL: https://news.ycombinator.com/item?id=50873021\nPoints: 45\n# Comments: 4\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-13 05:05:25",
+      "timestamp": 1797138325
+    },
+    {
+      "id": "b581fbc72a60",
+      "title": "Inside Nokia's 60 KB General MIDI Soundbank",
+      "link": "https://www.mattmontag.com/music/nokia-chippy-soundbank",
+      "summary": "\nArticle URL: https://www.mattmontag.com/music/nokia-chippy-soundbank\nComments URL: https://news.ycombinator.com/item?id=50872944\nPoints: 30\n# Comments: 1\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-13 04:45:55",
+      "timestamp": 1797137155
+    },
+    {
+      "id": "e901587bc9c6",
+      "title": "RScode: A VSCode Clone in Rust",
+      "link": "https://github.com/rokartur/rscode",
+      "summary": "\nArticle URL: https://github.com/rokartur/rscode\nComments URL: https://news.ycombinator.com/item?id=50872936\nPoints: 49\n# Comments: 16\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-13 04:45:00",
+      "timestamp": 1797137100
+    },
+    {
+      "id": "8f1567b92550",
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "link": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "summary": "\nArticle URL: https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md\nComments URL: https://news.ycombinator.com/item?id=50872883\nPoints: 106\n# Comments: 8\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-13 04:34:55",
+      "timestamp": 1797136495
+    },
+    {
+      "id": "8f80b66ba1c9",
+      "title": "Ask HN: What are you optimistic about?",
+      "link": "https://news.ycombinator.com/item?id=50872798",
+      "summary": "\nI’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN.Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about)\n\nComments URL: https://news.ycombinator.com/item?id=50872798\nPoints: 131\n# Comments: ",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-13 04:16:47",
+      "timestamp": 1797135407
+    },
+    {
+      "id": "03fa2e22b4d8",
+      "title": "An Agreement with André, and What's Next",
+      "link": "https://rubycentral.org/news/an-agreement-and-whats-next/",
+      "summary": "\nArticle URL: https://rubycentral.org/news/an-agreement-and-whats-next/\nComments URL: https://news.ycombinator.com/item?id=50872758\nPoints: 33\n# Comments: 8\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-13 04:10:39",
+      "timestamp": 1797135039
+    },
+    {
+      "id": "6d1cb5ccc53e",
+      "title": "SSH-only operating system for the Macintosh SE",
+      "link": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
+      "summary": "\nArticle URL: https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/\nComments URL: https://news.ycombinator.com/item?id=50872481\nPoints: 45\n# Comments: 11\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-13 03:11:46",
+      "timestamp": 1797131506
+    },
+    {
+      "id": "e96843e808fa",
+      "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
+      "link": "https://sspai.com/post/118271",
+      "summary": "如果一台设备在物理上属于你，在软件和固件层面却始终由厂商决定你能做什么，那么你究竟拥有了这台设备的多少？查看全文",
+      "source": "少数派",
+      "category": "vertical",
+      "lang": "zh",
+      "published": "2026-12-13 10:48:46",
+      "timestamp": 1797130126
+    },
+    {
+      "id": "1d37cc518574",
+      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+      "link": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+      "summary": "\nArticle URL: https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/\nComments URL: https://news.ycombinator.com/item?id=50871717\nPoints: 90\n# Comments: 14\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-13 01:03:29",
+      "timestamp": 1797123809
+    },
+    {
+      "id": "8b69989550e4",
+      "title": "Installing PWA just became way easier",
+      "link": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "summary": "\nArticle URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/\nComments URL: https://news.ycombinator.com/item?id=50871407\nPoints: 206\n# Comments: 79\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-13 00:21:40",
+      "timestamp": 1797121300
+    },
+    {
+      "id": "7308a3905f93",
+      "title": "Why JRR Tolkien never goes out of date",
+      "link": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
+      "summary": "\nArticle URL: https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date\nComments URL: https://news.ycombinator.com/item?id=50870982\nPoints: 59\n# Comments: 121\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-12 23:24:58",
+      "timestamp": 1797117898
+    },
+    {
+      "id": "eeb5faeff4af",
+      "title": "The extended Riemann hypothesis",
+      "link": "https://math.mit.edu/~drew/erh/",
+      "summary": "\nArticle URL: https://math.mit.edu/~drew/erh/\nComments URL: https://news.ycombinator.com/item?id=50870672\nPoints: 380\n# Comments: 201\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-12 22:48:46",
+      "timestamp": 1797115726
+    },
+    {
+      "id": "6ee306fa91bd",
+      "title": "BMDS – Bare Metal Do Stuff",
+      "link": "https://github.com/jthwho/bmds",
+      "summary": "\nArticle URL: https://github.com/jthwho/bmds\nComments URL: https://news.ycombinator.com/item?id=50870327\nPoints: 102\n# Comments: 22\n",
+      "source": "Hacker News",
+      "category": "product",
+      "lang": "en",
+      "published": "2026-12-12 22:17:45",
+      "timestamp": 1797113865
+    },
+    {
+      "id": "98831483191a",
+      "title": "I found re-used images in Alzheimer's papers",
+      "link": "https://science.caseyhandmer.com/alzheimers/",
+      "summary": "\nArticle URL: https://science.caseyhandmer.com/alzheimers/\nComments URL: https://news.ycombinator.com/item?id=50870018\nPoints: 547\n# Comments: 246\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-12 21:44:48",
+      "timestamp": 1797111888
+    },
+    {
+      "id": "57b3c014fcce",
+      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+      "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+      "summary": "\nArticle URL: https://www.tunbury.org/2026/12/02/zinc-fpga/\nComments URL: https://news.ycombinator.com/item?id=50869674\nPoints: 127\n# Comments: 5\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-12 21:13:04",
+      "timestamp": 1797109984
+    },
+    {
+      "id": "5d709e340421",
+      "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+      "link": "https://github.com/Pauli1Go/a12z-linux",
+      "summary": "\nArticle URL: https://github.com/Pauli1Go/a12z-linux\nComments URL: https://news.ycombinator.com/item?id=50869295\nPoints: 115\n# Comments: 17\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-12 20:33:39",
+      "timestamp": 1797107619
+    },
+    {
+      "id": "ecbdc000df79",
+      "title": "Cat Petting Simulator",
+      "link": "https://pet-the-cat.pages.dev/",
+      "summary": "\nArticle URL: https://pet-the-cat.pages.dev/\nComments URL: https://news.ycombinator.com/item?id=50869171\nPoints: 321\n# Comments: 103\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-12 20:19:27",
+      "timestamp": 1797106767
     },
     {
       "id": "431b1bfaf776",
@@ -57,6 +244,17 @@
       "timestamp": 1797062034
     },
     {
+      "id": "1dee7d2b2b4a",
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "link": "https://www.qbitai.com/2026/12/516721.html",
+      "summary": "纯代码Coding出有声视频",
+      "source": "量子位",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-12 06:51:10",
+      "timestamp": 1797058270
+    },
+    {
       "id": "f4a440969318",
       "title": "2026 全球主流 AI 大模型实测盘点",
       "link": "https://sspai.com/post/120297",
@@ -68,147 +266,37 @@
       "timestamp": 1797057634
     },
     {
-      "id": "3263cf91ea30",
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "summary": "\nArticle URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/\nComments URL: https://news.ycombinator.com/item?id=50863065\nPoints: 270\n# Comments: 81\n",
-      "source": "Hacker News",
+      "id": "1b78555461af",
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "link": "https://www.qbitai.com/2026/12/516713.html",
+      "summary": "机器人必须及时应对变化",
+      "source": "量子位",
       "category": "tool",
-      "lang": "en",
-      "published": "2026-12-12 06:09:21",
-      "timestamp": 1797055761
+      "lang": "zh",
+      "published": "2026-12-12 04:21:43",
+      "timestamp": 1797049303
     },
     {
-      "id": "5c30c2586288",
-      "title": "Notes on the TRACE Act",
-      "link": "https://neilmacintyre.com/posts/trace-act/",
-      "summary": "\nArticle URL: https://neilmacintyre.com/posts/trace-act/\nComments URL: https://news.ycombinator.com/item?id=50862859\nPoints: 181\n# Comments: 61\n",
-      "source": "Hacker News",
+      "id": "e88467d91449",
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "link": "https://www.qbitai.com/2026/12/516705.html",
+      "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+      "source": "量子位",
       "category": "tool",
-      "lang": "en",
-      "published": "2026-12-12 05:16:54",
-      "timestamp": 1797052614
+      "lang": "zh",
+      "published": "2026-12-12 02:52:20",
+      "timestamp": 1797043940
     },
     {
-      "id": "533bac784327",
-      "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-      "link": "https://rdui.app",
-      "summary": "\nI had this playful dream of making a UI toolkit that uses reaction-diffusion as its building blocks. I imagined organic window-blobs that press into each other and stick together like soap bubbles, and solitons emitted when you click things, scurrying around and triggering things to happen. Fluid s",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-12 03:38:42",
-      "timestamp": 1797046722
-    },
-    {
-      "id": "2b023cd148fc",
-      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-      "link": "https://eraofai.org/",
-      "summary": "\nArticle URL: https://eraofai.org/\nComments URL: https://news.ycombinator.com/item?id=50861666\nPoints: 77\n# Comments: 24\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-12 01:34:36",
-      "timestamp": 1797039276
-    },
-    {
-      "id": "4b9ac812c4c7",
-      "title": "How Diplomats See the World",
-      "link": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-      "summary": "\nArticle URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world\nComments URL: https://news.ycombinator.com/item?id=50861500\nPoints: 348\n# Comments: 75\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-12 01:09:04",
-      "timestamp": 1797037744
-    },
-    {
-      "id": "7ee4db65cbe9",
-      "title": "What's new in TensorFlow 2.22",
-      "link": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
-      "summary": "\nArticle URL: https://developers.googleblog.com/whats-new-in-tensorflow-222/\nComments URL: https://news.ycombinator.com/item?id=50860741\nPoints: 149\n# Comments: 39\n",
-      "source": "Hacker News",
+      "id": "8e9dc0adfeaa",
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "link": "https://www.qbitai.com/2026/12/516677.html",
+      "summary": "把自家生态整闭环了…",
+      "source": "量子位",
       "category": "product",
-      "lang": "en",
-      "published": "2026-12-11 23:26:07",
-      "timestamp": 1797031567
-    },
-    {
-      "id": "6eb085f8dc29",
-      "title": "Cosmopolitan v5.0",
-      "link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-      "summary": "\nArticle URL: https://github.com/jart/cosmopolitan/releases/tag/5.0.0\nComments URL: https://news.ycombinator.com/item?id=50860580\nPoints: 331\n# Comments: 81\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-11 23:10:41",
-      "timestamp": 1797030641
-    },
-    {
-      "id": "e9695c8d0bd7",
-      "title": "Detecting unreported random number generation in scientific papers",
-      "link": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-      "summary": "\nArticle URL: https://moreisdifferent.blog/p/detecting-random-number-generator\nComments URL: https://news.ycombinator.com/item?id=50859662\nPoints: 370\n# Comments: 99\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-11 21:40:53",
-      "timestamp": 1797025253
-    },
-    {
-      "id": "82f08d273f88",
-      "title": "Portable Markdown – A PDF Alternative",
-      "link": "https://portablemarkdown.com",
-      "summary": "\nArticle URL: https://portablemarkdown.com\nComments URL: https://news.ycombinator.com/item?id=50859578\nPoints: 457\n# Comments: 205\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-11 21:32:56",
-      "timestamp": 1797024776
-    },
-    {
-      "id": "f9137d8aa631",
-      "title": "A kind thing more people should do",
-      "link": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
-      "summary": "\nArticle URL: https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/\nComments URL: https://news.ycombinator.com/item?id=50859459\nPoints: 213\n# Comments: 55\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-11 21:23:24",
-      "timestamp": 1797024204
-    },
-    {
-      "id": "aeb78e847a5c",
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "summary": "\nArticle URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence\nComments URL: https://news.ycombinator.com/item?id=50859326\nPoints: 448\n# Comments: 205\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-11 21:12:51",
-      "timestamp": 1797023571
-    },
-    {
-      "id": "9bfbb4b43e5f",
-      "title": "GPT-6.3 Astra",
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "summary": "\nhttps://x.com/ArtificialAnlys/status/2131467792155312418\n\nComments URL: https://news.ycombinator.com/item?id=50857431\nPoints: 1535\n# Comments: 847\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-11 18:57:48",
-      "timestamp": 1797015468
-    },
-    {
-      "id": "2e67b1e0a2e4",
-      "title": "Jank is being renamed to ClojureNative",
-      "link": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-      "summary": "\nArticle URL: https://jank-lang.org/blog/2026-12-11-clojurenative/\nComments URL: https://news.ycombinator.com/item?id=50857365\nPoints: 399\n# Comments: 76\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-11 18:53:40",
-      "timestamp": 1797015220
+      "lang": "zh",
+      "published": "2026-12-12 02:40:24",
+      "timestamp": 1797043224
     },
     {
       "id": "04adacb3cf3d",
@@ -220,39 +308,6 @@
       "lang": "en",
       "published": "2026-12-11 18:23:07",
       "timestamp": 1797013387
-    },
-    {
-      "id": "19ea4c839856",
-      "title": "Lean is cool, but have you heard of Dafny?",
-      "link": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
-      "summary": "\nArticle URL: https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny\nComments URL: https://news.ycombinator.com/item?id=50856392\nPoints: 234\n# Comments: 63\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-11 17:42:32",
-      "timestamp": 1797010952
-    },
-    {
-      "id": "bfeb7ca975bc",
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "link": "https://arxiv.org/abs/2509.24372",
-      "summary": "\nArticle URL: https://arxiv.org/abs/2509.24372\nComments URL: https://news.ycombinator.com/item?id=50855968\nPoints: 213\n# Comments: 40\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-11 17:12:56",
-      "timestamp": 1797009176
-    },
-    {
-      "id": "23f4de6e54a4",
-      "title": "Ask HN: Technical books for learning AI?",
-      "link": "https://news.ycombinator.com/item?id=50854831",
-      "summary": "\nBasically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!\n\nComments URL: https://news.ycombinator.com/item?id=50854831\nPoints: 254\n# Comments: 113\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-11 15:57:15",
-      "timestamp": 1797004635
     },
     {
       "id": "1720f12f1fb9",
@@ -343,17 +398,6 @@
       "timestamp": 1796966988
     },
     {
-      "id": "2a6512aadee2",
-      "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
-      "link": "https://www.qbitai.com/2026/12/516515.html",
-      "summary": "接入1.5万插件",
-      "source": "量子位",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-11 02:50:22",
-      "timestamp": 1796957422
-    },
-    {
       "id": "c96b8d9fe5dc",
       "title": "AI 时代，孩子还需要培养阅读能力吗？",
       "link": "https://sspai.com/post/118462",
@@ -363,39 +407,6 @@
       "lang": "zh",
       "published": "2026-12-11 10:45:51",
       "timestamp": 1796957151
-    },
-    {
-      "id": "bd62a1f9cf30",
-      "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
-      "link": "https://www.qbitai.com/2026/12/516501.html",
-      "summary": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
-      "source": "量子位",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-11 02:35:21",
-      "timestamp": 1796956521
-    },
-    {
-      "id": "bd6b736d6dce",
-      "title": "智己压轴旗舰33.98万开卖，后轮转向也能交给AI了",
-      "link": "https://www.qbitai.com/2026/12/516470.html",
-      "summary": "全系标配3颗激光雷达+英伟达Thor\n",
-      "source": "量子位",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-11 01:44:17",
-      "timestamp": 1796953457
-    },
-    {
-      "id": "138d2764fb7a",
-      "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
-      "link": "https://www.qbitai.com/2026/12/516452.html",
-      "summary": "通用智能正在从屏幕走向物理世界",
-      "source": "量子位",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-11 01:35:42",
-      "timestamp": 1796952942
     },
     {
       "id": "cab96e54fd5a",
@@ -462,17 +473,6 @@
       "lang": "en",
       "published": "2026-12-09 14:22:13",
       "timestamp": 1796826133
-    },
-    {
-      "id": "56fad4fe7af5",
-      "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
-      "link": "https://sspai.com/post/120244",
-      "summary": "在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ...查看全文",
-      "source": "少数派",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-09 17:30:00",
-      "timestamp": 1796808600
     },
     {
       "id": "51b5ddfa7d26",
