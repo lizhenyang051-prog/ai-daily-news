@@ -1,126 +1,346 @@
 {
-  "updated_at": "2026-12-13 11:20:53",
+  "updated_at": "2026-12-14 12:04:03",
   "articles": [
     {
-      "id": "556e33dc9466",
-      "title": "Ace Music V1 Flash: Local open weight text to song",
-      "link": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "summary": "\nArticle URL: https://github.com/ACE-Music/ACE-Music-V1-Flash\nComments URL: https://news.ycombinator.com/item?id=50874344\nPoints: 19\n# Comments: 13\n",
+      "id": "a6131471eb4c",
+      "title": "Advent of NT4",
+      "link": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+      "summary": "\nArticle URL: https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html\nComments URL: https://news.ycombinator.com/item?id=50888384\nPoints: 11\n# Comments: 3\n",
       "source": "Hacker News",
       "category": "tool",
       "lang": "en",
-      "published": "2026-12-13 09:30:38",
-      "timestamp": 1797154238
+      "published": "2026-12-14 11:23:15",
+      "timestamp": 1797247395
     },
     {
-      "id": "99d859b208cf",
-      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
-      "link": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
-      "summary": "\nArticle URL: https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html\nComments URL: https://news.ycombinator.com/item?id=50874099\nPoints: 11\n# Comments: 0\n",
+      "id": "0ff3a265e547",
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "link": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "summary": "\nArticle URL: https://github.com/google-antigravity/antigravity-cli/issues/1641\nComments URL: https://news.ycombinator.com/item?id=50888073\nPoints: 8\n# Comments: 0\n",
       "source": "Hacker News",
-      "category": "tool",
+      "category": "product",
       "lang": "en",
-      "published": "2026-12-13 08:54:24",
-      "timestamp": 1797152064
+      "published": "2026-12-14 10:40:24",
+      "timestamp": 1797244824
     },
     {
-      "id": "0175e67a5770",
-      "title": "Oxford Handbooks",
-      "link": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
-      "summary": "\nArticle URL: https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk\nComments URL: https://news.ycombinator.com/item?id=50873458\nPoints: 39\n# Comments: 15\n",
-      "source": "Hacker News",
+      "id": "90cca40126be",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The st",
+      "source": "MIT Tech Review",
       "category": "tool",
       "lang": "en",
-      "published": "2026-12-13 06:54:47",
-      "timestamp": 1797144887
+      "published": "2026-12-14 10:00:00",
+      "timestamp": 1797242400
     },
     {
-      "id": "c8db003588de",
-      "title": "Memory safe C and C++, checked at compile time",
-      "link": "https://safe-c-project.github.io/",
-      "summary": "\nArticle URL: https://safe-c-project.github.io/\nComments URL: https://news.ycombinator.com/item?id=50873078\nPoints: 169\n# Comments: 81\n",
-      "source": "Hacker News",
+      "id": "e128c10d0b3a",
+      "title": "派评 | 近期值得关注的 App",
+      "link": "https://sspai.com/post/120675",
+      "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文",
+      "source": "少数派",
       "category": "tool",
-      "lang": "en",
-      "published": "2026-12-13 05:21:47",
-      "timestamp": 1797139307
+      "lang": "zh",
+      "published": "2026-12-14 17:40:50",
+      "timestamp": 1797241250
     },
     {
-      "id": "1b63009f0f27",
-      "title": "OriDomi – fold the DOM like paper",
-      "link": "https://oridomi.dmotz.net/",
-      "summary": "\nArticle URL: https://oridomi.dmotz.net/\nComments URL: https://news.ycombinator.com/item?id=50873021\nPoints: 45\n# Comments: 4\n",
-      "source": "Hacker News",
+      "id": "8a98baf107f2",
+      "title": "从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验",
+      "link": "https://sspai.com/post/120661",
+      "summary": "在iPhone、iPad和Mac这些屏幕尺寸、交互方式各不相同的设备上玩游戏，体验上有什么区别？最近，我们有机会体验到了几款国内外开发商出品的游戏，其中不少还专门为iPhoneDuo做了适配。借着这个 ...查看全文",
+      "source": "少数派",
       "category": "tool",
-      "lang": "en",
-      "published": "2026-12-13 05:05:25",
-      "timestamp": 1797138325
+      "lang": "zh",
+      "published": "2026-12-14 16:12:46",
+      "timestamp": 1797235966
     },
     {
-      "id": "b581fbc72a60",
-      "title": "Inside Nokia's 60 KB General MIDI Soundbank",
-      "link": "https://www.mattmontag.com/music/nokia-chippy-soundbank",
-      "summary": "\nArticle URL: https://www.mattmontag.com/music/nokia-chippy-soundbank\nComments URL: https://news.ycombinator.com/item?id=50872944\nPoints: 30\n# Comments: 1\n",
+      "id": "fa061f2f271e",
+      "title": "TortillaGit: TortoiseGit for Everyone!",
+      "link": "https://tortillagit.org",
+      "summary": "\nArticle URL: https://tortillagit.org\nComments URL: https://news.ycombinator.com/item?id=50885546\nPoints: 43\n# Comments: 60\n",
       "source": "Hacker News",
       "category": "tool",
       "lang": "en",
-      "published": "2026-12-13 04:45:55",
-      "timestamp": 1797137155
+      "published": "2026-12-14 05:10:43",
+      "timestamp": 1797225043
     },
     {
-      "id": "e901587bc9c6",
-      "title": "RScode: A VSCode Clone in Rust",
-      "link": "https://github.com/rokartur/rscode",
-      "summary": "\nArticle URL: https://github.com/rokartur/rscode\nComments URL: https://news.ycombinator.com/item?id=50872936\nPoints: 49\n# Comments: 16\n",
-      "source": "Hacker News",
+      "id": "52533a322aad",
+      "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
+      "link": "https://sspai.com/post/120610",
+      "summary": "常年与王家卫合作的摄影指导杜可风，在接受《FilmandDigitalTimes》采访时，把灯光比作空间里的「风水」，他认为光线是最容易操控的元素，可以用来营造舒适感，而演员一旦因此和空间有了默契，动 ...查看全文",
+      "source": "少数派",
       "category": "tool",
-      "lang": "en",
-      "published": "2026-12-13 04:45:00",
-      "timestamp": 1797137100
+      "lang": "zh",
+      "published": "2026-12-14 10:00:14",
+      "timestamp": 1797213614
     },
     {
-      "id": "8f1567b92550",
-      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-      "link": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-      "summary": "\nArticle URL: https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md\nComments URL: https://news.ycombinator.com/item?id=50872883\nPoints: 106\n# Comments: 8\n",
+      "id": "e9278a2b3d7d",
+      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+      "link": "https://colo.to/vtv.html",
+      "summary": "\nArticle URL: https://colo.to/vtv.html\nComments URL: https://news.ycombinator.com/item?id=50883499\nPoints: 93\n# Comments: 13\n",
       "source": "Hacker News",
       "category": "tool",
       "lang": "en",
-      "published": "2026-12-13 04:34:55",
-      "timestamp": 1797136495
+      "published": "2026-12-14 00:45:48",
+      "timestamp": 1797209148
     },
     {
-      "id": "8f80b66ba1c9",
-      "title": "Ask HN: What are you optimistic about?",
-      "link": "https://news.ycombinator.com/item?id=50872798",
-      "summary": "\nI’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN.Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about)\n\nComments URL: https://news.ycombinator.com/item?id=50872798\nPoints: 131\n# Comments: ",
+      "id": "c016cf1adc4a",
+      "title": "Be sure to clean up your SPF records when moving hosts",
+      "link": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+      "summary": "\nArticle URL: https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/\nComments URL: https://news.ycombinator.com/item?id=50883376\nPoints: 103\n# Comments: 31\n",
       "source": "Hacker News",
       "category": "tool",
       "lang": "en",
-      "published": "2026-12-13 04:16:47",
-      "timestamp": 1797135407
+      "published": "2026-12-14 00:33:06",
+      "timestamp": 1797208386
     },
     {
-      "id": "03fa2e22b4d8",
-      "title": "An Agreement with André, and What's Next",
-      "link": "https://rubycentral.org/news/an-agreement-and-whats-next/",
-      "summary": "\nArticle URL: https://rubycentral.org/news/an-agreement-and-whats-next/\nComments URL: https://news.ycombinator.com/item?id=50872758\nPoints: 33\n# Comments: 8\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-13 04:10:39",
-      "timestamp": 1797135039
+      "id": "67405db8cf63",
+      "title": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
+      "link": "https://sspai.com/post/120643",
+      "summary": "民航局将充电宝 3C 要求扩大到境内始发国际航班OpenAI 发布 GPT-6.3 AstraTGA 2026 奖项公布澳大利亚青少年社交媒体禁令实施半年效果不佳闲鱼禁售境外大模型账号及境内外 API、Token 中转服务苹果计划在 2027 年全面更新产品线看看就行的简讯少数派的近期动态你可能错过的好文章查看全文",
+      "source": "少数派",
+      "category": "product",
+      "lang": "zh",
+      "published": "2026-12-14 07:31:44",
+      "timestamp": 1797204704
     },
     {
-      "id": "6d1cb5ccc53e",
-      "title": "SSH-only operating system for the Macintosh SE",
-      "link": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
-      "summary": "\nArticle URL: https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/\nComments URL: https://news.ycombinator.com/item?id=50872481\nPoints: 45\n# Comments: 11\n",
+      "id": "5c2505d56e38",
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "link": "https://vurt.org/articles/leaving-canonical/",
+      "summary": "\nArticle URL: https://vurt.org/articles/leaving-canonical/\nComments URL: https://news.ycombinator.com/item?id=50882876\nPoints: 503\n# Comments: 123\n",
       "source": "Hacker News",
       "category": "tool",
       "lang": "en",
-      "published": "2026-12-13 03:11:46",
-      "timestamp": 1797131506
+      "published": "2026-12-13 23:31:19",
+      "timestamp": 1797204679
+    },
+    {
+      "id": "f95dff6cfa46",
+      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "summary": "\nArticle URL: https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md\nComments URL: https://news.ycombinator.com/item?id=50881180\nPoints: 201\n# Comments: 89\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-13 21:00:41",
+      "timestamp": 1797195641
+    },
+    {
+      "id": "83238f6830c3",
+      "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+      "link": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+      "summary": "\nArticle URL: https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036\nComments URL: https://news.ycombinator.com/item?id=50881178\nPoints: 0\n# Comments: 0\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-13 21:00:31",
+      "timestamp": 1797195631
+    },
+    {
+      "id": "e91b9c9a3c96",
+      "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
+      "link": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
+      "summary": "\nArticle URL: https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/\nComments URL: https://news.ycombinator.com/item?id=50880582\nPoints: 123\n# Comments: 113\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-13 20:14:45",
+      "timestamp": 1797192885
+    },
+    {
+      "id": "7f5ba17f6247",
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "link": "https://news.ycombinator.com/item?id=50880426",
+      "summary": "\nWhat are you working on? What have you been curious about lately?\n\nComments URL: https://news.ycombinator.com/item?id=50880426\nPoints: 309\n# Comments: 1015\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-13 19:58:37",
+      "timestamp": 1797191917
+    },
+    {
+      "id": "0f5f9b717bbb",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "link": "https://gravitylinux.org/blog/m4-release/",
+      "summary": "\nArticle URL: https://gravitylinux.org/blog/m4-release/\nComments URL: https://news.ycombinator.com/item?id=50880229\nPoints: 590\n# Comments: 272\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-13 19:39:58",
+      "timestamp": 1797190798
+    },
+    {
+      "id": "b6d1b8fbd5a9",
+      "title": "Google Fi adds Verizon as a second 5G network",
+      "link": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+      "summary": "\nhttps://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_n...https://arstechnica.com/google/2026/11/google-fi-adds-suppor...\n\nComments URL: https://news.ycombinator.com/item?id=50879762\nPoints: 251\n# Comments: 177\n",
+      "source": "Hacker News",
+      "category": "product",
+      "lang": "en",
+      "published": "2026-12-13 18:56:23",
+      "timestamp": 1797188183
+    },
+    {
+      "id": "3c54d3f51e84",
+      "title": "Rust Needs to Decentralize",
+      "link": "https://jyn.dev/rust-needs-to-decentralize/",
+      "summary": "\nArticle URL: https://jyn.dev/rust-needs-to-decentralize/\nComments URL: https://news.ycombinator.com/item?id=50877748\nPoints: 244\n# Comments: 155\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-13 15:46:35",
+      "timestamp": 1797176795
+    },
+    {
+      "id": "adc924aa734d",
+      "title": "2026年度AI十大趋势发布｜量子位智库",
+      "link": "https://www.qbitai.com/2026/12/516918.html",
+      "summary": "如何组织智能成为关键命题",
+      "source": "量子位",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-13 14:40:54",
+      "timestamp": 1797172854
+    },
+    {
+      "id": "1c79e9c9d8fb",
+      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+      "link": "https://www.qbitai.com/2026/12/516805.html",
+      "summary": "量子计算将以“双指数规律”增长",
+      "source": "量子位",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-13 14:35:32",
+      "timestamp": 1797172532
+    },
+    {
+      "id": "fc62439a6757",
+      "title": "First steps on a new server",
+      "link": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "summary": "\nArticle URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/\nComments URL: https://news.ycombinator.com/item?id=50876802\nPoints: 562\n# Comments: 260\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-13 14:28:14",
+      "timestamp": 1797172094
+    },
+    {
+      "id": "8c980b8c6861",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "summary": "\nArticle URL: https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md\nComments URL: https://news.ycombinator.com/item?id=50876782\nPoints: 307\n# Comments: 42\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-13 14:26:20",
+      "timestamp": 1797171980
+    },
+    {
+      "id": "5ca24af499f4",
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "link": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "summary": "\nArticle URL: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/\nComments URL: https://news.ycombinator.com/item?id=50876644\nPoints: 385\n# Comments: 153\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-13 14:14:38",
+      "timestamp": 1797171278
+    },
+    {
+      "id": "fb09097ed68c",
+      "title": "Ask HN: Best podcasts of 2026?",
+      "link": "https://news.ycombinator.com/item?id=50876124",
+      "summary": "\nFor me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll’s Mindscape - Cheeky Pint\n\nComments URL: https://news.ycombinator.com/item?id=50876124\nPoints: 374\n# Comments: 429\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-13 13:22:22",
+      "timestamp": 1797168142
+    },
+    {
+      "id": "393a41330a70",
+      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+      "link": "https://www.qbitai.com/2026/12/516849.html",
+      "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
+      "source": "量子位",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-13 06:52:53",
+      "timestamp": 1797144773
+    },
+    {
+      "id": "a59f5700ef6c",
+      "title": "OpenAI证明π与e代数独立，只用21页",
+      "link": "https://www.qbitai.com/2026/12/516837.html",
+      "summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
+      "source": "量子位",
+      "category": "product",
+      "lang": "zh",
+      "published": "2026-12-13 06:30:06",
+      "timestamp": 1797143406
+    },
+    {
+      "id": "ba09dc572780",
+      "title": "A guide through civil court for people who show up alone",
+      "link": "https://free.law/justice-initiatives/litigant-portal/",
+      "summary": "\nArticle URL: https://free.law/justice-initiatives/litigant-portal/\nComments URL: https://news.ycombinator.com/item?id=50872748\nPoints: 186\n# Comments: 54\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-13 04:08:35",
+      "timestamp": 1797134915
+    },
+    {
+      "id": "690265ccafaa",
+      "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+      "link": "https://www.qbitai.com/2026/12/516815.html",
+      "summary": "“AI时代的奈飞正在冉冉升起”",
+      "source": "量子位",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-13 04:00:17",
+      "timestamp": 1797134417
+    },
+    {
+      "id": "83c8e709a51e",
+      "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+      "link": "https://www.qbitai.com/2026/12/516751.html",
+      "summary": "数学家已验证",
+      "source": "量子位",
+      "category": "product",
+      "lang": "zh",
+      "published": "2026-12-13 03:54:26",
+      "timestamp": 1797134066
+    },
+    {
+      "id": "549763024d21",
+      "title": "Opus and Sonnet keep breaking written rules in skills",
+      "link": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+      "summary": "\nArticle URL: https://ajaychavda.com/blog/turn-off-superpowers-frontier-models\nComments URL: https://news.ycombinator.com/item?id=50872677\nPoints: 234\n# Comments: 170\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-13 03:53:26",
+      "timestamp": 1797134006
+    },
+    {
+      "id": "0ab6cb3e6d1b",
+      "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+      "link": "https://www.qbitai.com/2026/12/516739.html",
+      "summary": "奥特曼：OpenAI彻底回来了",
+      "source": "量子位",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-13 03:52:06",
+      "timestamp": 1797133926
     },
     {
       "id": "e96843e808fa",
@@ -134,103 +354,15 @@
       "timestamp": 1797130126
     },
     {
-      "id": "1d37cc518574",
-      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-      "link": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-      "summary": "\nArticle URL: https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/\nComments URL: https://news.ycombinator.com/item?id=50871717\nPoints: 90\n# Comments: 14\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-13 01:03:29",
-      "timestamp": 1797123809
-    },
-    {
-      "id": "8b69989550e4",
-      "title": "Installing PWA just became way easier",
-      "link": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-      "summary": "\nArticle URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/\nComments URL: https://news.ycombinator.com/item?id=50871407\nPoints: 206\n# Comments: 79\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-13 00:21:40",
-      "timestamp": 1797121300
-    },
-    {
-      "id": "7308a3905f93",
-      "title": "Why JRR Tolkien never goes out of date",
-      "link": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
-      "summary": "\nArticle URL: https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date\nComments URL: https://news.ycombinator.com/item?id=50870982\nPoints: 59\n# Comments: 121\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-12 23:24:58",
-      "timestamp": 1797117898
-    },
-    {
-      "id": "eeb5faeff4af",
-      "title": "The extended Riemann hypothesis",
-      "link": "https://math.mit.edu/~drew/erh/",
-      "summary": "\nArticle URL: https://math.mit.edu/~drew/erh/\nComments URL: https://news.ycombinator.com/item?id=50870672\nPoints: 380\n# Comments: 201\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-12 22:48:46",
-      "timestamp": 1797115726
-    },
-    {
-      "id": "6ee306fa91bd",
-      "title": "BMDS – Bare Metal Do Stuff",
-      "link": "https://github.com/jthwho/bmds",
-      "summary": "\nArticle URL: https://github.com/jthwho/bmds\nComments URL: https://news.ycombinator.com/item?id=50870327\nPoints: 102\n# Comments: 22\n",
+      "id": "6366c43260b1",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "summary": "\nArticle URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/\nComments URL: https://news.ycombinator.com/item?id=50869724\nPoints: 631\n# Comments: 206\n",
       "source": "Hacker News",
       "category": "product",
       "lang": "en",
-      "published": "2026-12-12 22:17:45",
-      "timestamp": 1797113865
-    },
-    {
-      "id": "98831483191a",
-      "title": "I found re-used images in Alzheimer's papers",
-      "link": "https://science.caseyhandmer.com/alzheimers/",
-      "summary": "\nArticle URL: https://science.caseyhandmer.com/alzheimers/\nComments URL: https://news.ycombinator.com/item?id=50870018\nPoints: 547\n# Comments: 246\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-12 21:44:48",
-      "timestamp": 1797111888
-    },
-    {
-      "id": "57b3c014fcce",
-      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
-      "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
-      "summary": "\nArticle URL: https://www.tunbury.org/2026/12/02/zinc-fpga/\nComments URL: https://news.ycombinator.com/item?id=50869674\nPoints: 127\n# Comments: 5\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-12 21:13:04",
-      "timestamp": 1797109984
-    },
-    {
-      "id": "5d709e340421",
-      "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
-      "link": "https://github.com/Pauli1Go/a12z-linux",
-      "summary": "\nArticle URL: https://github.com/Pauli1Go/a12z-linux\nComments URL: https://news.ycombinator.com/item?id=50869295\nPoints: 115\n# Comments: 17\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-12 20:33:39",
-      "timestamp": 1797107619
-    },
-    {
-      "id": "ecbdc000df79",
-      "title": "Cat Petting Simulator",
-      "link": "https://pet-the-cat.pages.dev/",
-      "summary": "\nArticle URL: https://pet-the-cat.pages.dev/\nComments URL: https://news.ycombinator.com/item?id=50869171\nPoints: 321\n# Comments: 103\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-12 20:19:27",
-      "timestamp": 1797106767
+      "published": "2026-12-12 21:18:38",
+      "timestamp": 1797110318
     },
     {
       "id": "431b1bfaf776",
@@ -288,17 +420,6 @@
       "timestamp": 1797043940
     },
     {
-      "id": "8e9dc0adfeaa",
-      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
-      "link": "https://www.qbitai.com/2026/12/516677.html",
-      "summary": "把自家生态整闭环了…",
-      "source": "量子位",
-      "category": "product",
-      "lang": "zh",
-      "published": "2026-12-12 02:40:24",
-      "timestamp": 1797043224
-    },
-    {
       "id": "04adacb3cf3d",
       "title": "Why dim software factories are the way forward",
       "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
@@ -308,39 +429,6 @@
       "lang": "en",
       "published": "2026-12-11 18:23:07",
       "timestamp": 1797013387
-    },
-    {
-      "id": "1720f12f1fb9",
-      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-      "link": "https://www.qbitai.com/2026/12/516661.html",
-      "summary": "两款语音模型，一并放送",
-      "source": "量子位",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-11 14:12:47",
-      "timestamp": 1796998367
-    },
-    {
-      "id": "160821f832b4",
-      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-      "link": "https://www.qbitai.com/2026/12/516571.html",
-      "summary": "SenseNova Realita",
-      "source": "量子位",
-      "category": "vertical",
-      "lang": "zh",
-      "published": "2026-12-11 13:53:48",
-      "timestamp": 1796997228
-    },
-    {
-      "id": "a1645ece57b0",
-      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
-      "link": "https://www.qbitai.com/2026/12/516558.html",
-      "summary": "“部分前沿研究能力超出预期”",
-      "source": "量子位",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-11 10:59:39",
-      "timestamp": 1796986779
     },
     {
       "id": "c48658798623",
@@ -354,28 +442,6 @@
       "timestamp": 1796985793
     },
     {
-      "id": "3948c8098ec3",
-      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
-      "link": "https://www.qbitai.com/2026/12/516554.html",
-      "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
-      "source": "量子位",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-11 08:36:54",
-      "timestamp": 1796978214
-    },
-    {
-      "id": "36b42fceeec0",
-      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
-      "link": "https://www.qbitai.com/2026/12/516549.html",
-      "summary": "攻坚整机推理、端云协同与内生安全三道关",
-      "source": "量子位",
-      "category": "case",
-      "lang": "zh",
-      "published": "2026-12-11 08:31:46",
-      "timestamp": 1796977906
-    },
-    {
       "id": "a7d0cbf0cb6b",
       "title": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
       "link": "https://sspai.com/post/84834",
@@ -387,17 +453,6 @@
       "timestamp": 1796972436
     },
     {
-      "id": "2a9c62d0fcf9",
-      "title": "刚刚，OpenAI被曝解散了数学团队",
-      "link": "https://www.qbitai.com/2026/12/516523.html",
-      "summary": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
-      "source": "量子位",
-      "category": "product",
-      "lang": "zh",
-      "published": "2026-12-11 05:29:48",
-      "timestamp": 1796966988
-    },
-    {
       "id": "c96b8d9fe5dc",
       "title": "AI 时代，孩子还需要培养阅读能力吗？",
       "link": "https://sspai.com/post/118462",
@@ -407,50 +462,6 @@
       "lang": "zh",
       "published": "2026-12-11 10:45:51",
       "timestamp": 1796957151
-    },
-    {
-      "id": "cab96e54fd5a",
-      "title": "派早报：小米推出多款新品等",
-      "link": "https://sspai.com/post/120372",
-      "summary": "大上科技发布彩色墨水屏手机投屏器 Link2C 等。查看全文",
-      "source": "少数派",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-11 08:43:14",
-      "timestamp": 1796949794
-    },
-    {
-      "id": "0a9eaad4bf39",
-      "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
-      "link": "https://sspai.com/post/117393",
-      "summary": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。查看全文",
-      "source": "少数派",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-10 14:10:09",
-      "timestamp": 1796883009
-    },
-    {
-      "id": "56e08c9c1496",
-      "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
-      "link": "https://sspai.com/post/93614",
-      "summary": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。查看全文",
-      "source": "少数派",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-10 11:32:51",
-      "timestamp": 1796873571
-    },
-    {
-      "id": "a394069af0ab",
-      "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
-      "link": "https://sspai.com/post/120288",
-      "summary": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。查看全文",
-      "source": "少数派",
-      "category": "product",
-      "lang": "zh",
-      "published": "2026-12-10 08:15:46",
-      "timestamp": 1796861746
     },
     {
       "id": "9659a794e124",
@@ -539,17 +550,6 @@
       "lang": "en",
       "published": "2026-12-01 15:00:00",
       "timestamp": 1796137200
-    },
-    {
-      "id": "7cf4b3f29d43",
-      "title": "Securing the enterprise with AI detection and response",
-      "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap",
-      "source": "MIT Tech Review",
-      "category": "product",
-      "lang": "en",
-      "published": "2026-12-01 13:00:00",
-      "timestamp": 1796130000
     }
   ]
 }
