@@ -1,27 +1,401 @@
 {
-  "updated_at": "2026-12-14 12:04:03",
+  "updated_at": "2026-12-15 17:59:37",
   "articles": [
     {
-      "id": "a6131471eb4c",
-      "title": "Advent of NT4",
-      "link": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
-      "summary": "\nArticle URL: https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html\nComments URL: https://news.ycombinator.com/item?id=50888384\nPoints: 11\n# Comments: 3\n",
+      "id": "4600a7d34c87",
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "link": "https://github.com/rfgplk/fibmalloc",
+      "summary": "\nArticle URL: https://github.com/rfgplk/fibmalloc\nComments URL: https://news.ycombinator.com/item?id=50907779\nPoints: 19\n# Comments: 1\n",
       "source": "Hacker News",
       "category": "tool",
       "lang": "en",
-      "published": "2026-12-14 11:23:15",
-      "timestamp": 1797247395
+      "published": "2026-12-15 17:26:23",
+      "timestamp": 1797355583
     },
     {
-      "id": "0ff3a265e547",
-      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-      "link": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
-      "summary": "\nArticle URL: https://github.com/google-antigravity/antigravity-cli/issues/1641\nComments URL: https://news.ycombinator.com/item?id=50888073\nPoints: 8\n# Comments: 0\n",
+      "id": "00449b26aafc",
+      "title": "Stellantis to Pause Production at Nine North American Plants",
+      "link": "https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html",
+      "summary": "\nArticle URL: https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html\nComments URL: https://news.ycombinator.com/item?id=50907738\nPoints: 8\n# Comments: 0\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-15 17:23:50",
+      "timestamp": 1797355430
+    },
+    {
+      "id": "9cb186aeb734",
+      "title": "Sprites 2",
+      "link": "https://docs.fly.io/sprites/sprites-2/overview",
+      "summary": "\nArticle URL: https://docs.fly.io/sprites/sprites-2/overview\nComments URL: https://news.ycombinator.com/item?id=50906969\nPoints: 13\n# Comments: 6\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-15 16:32:53",
+      "timestamp": 1797352373
+    },
+    {
+      "id": "8d2947fc2adc",
+      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "summary": "\nArticle URL: https://help.openai.com/en/articles/6825453-chatgpt-release-notes\nComments URL: https://news.ycombinator.com/item?id=50906936\nPoints: 43\n# Comments: 17\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-15 16:30:49",
+      "timestamp": 1797352249
+    },
+    {
+      "id": "f882a20a1f03",
+      "title": "Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act",
+      "link": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
+      "summary": "\nArticle URL: https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/\nComments URL: https://news.ycombinator.com/item?id=50906896\nPoints: 101\n# Comments: 46\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-15 16:28:08",
+      "timestamp": 1797352088
+    },
+    {
+      "id": "aa0016c5588c",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "link": "https://jo3-l.dev/posts/chonky-sdk/",
+      "summary": "\nArticle URL: https://jo3-l.dev/posts/chonky-sdk/\nComments URL: https://news.ycombinator.com/item?id=50906767\nPoints: 16\n# Comments: 3\n",
       "source": "Hacker News",
       "category": "product",
       "lang": "en",
-      "published": "2026-12-14 10:40:24",
-      "timestamp": 1797244824
+      "published": "2026-12-15 16:19:24",
+      "timestamp": 1797351564
+    },
+    {
+      "id": "bc251941c51a",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "link": "https://github.com/lostfnm/hotd0g",
+      "summary": "\nArticle URL: https://github.com/lostfnm/hotd0g\nComments URL: https://news.ycombinator.com/item?id=50906571\nPoints: 569\n# Comments: 221\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-15 16:03:32",
+      "timestamp": 1797350612
+    },
+    {
+      "id": "337924e60be4",
+      "title": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
+      "link": "https://twitter.com/ProtonVPN/status/2132843995231666445",
+      "summary": "\nArticle URL: https://twitter.com/ProtonVPN/status/2132843995231666445\nComments URL: https://news.ycombinator.com/item?id=50906352\nPoints: 68\n# Comments: 40\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-15 15:46:38",
+      "timestamp": 1797349598
+    },
+    {
+      "id": "be996a28fa09",
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "link": "https://arxiv.org/abs/2612.19018",
+      "summary": "\nArticle URL: https://arxiv.org/abs/2612.19018\nComments URL: https://news.ycombinator.com/item?id=50906326\nPoints: 19\n# Comments: 0\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-15 15:44:26",
+      "timestamp": 1797349466
+    },
+    {
+      "id": "2cbc92689a37",
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "link": "https://github.com/tenderlove/zruby",
+      "summary": "\nArticle URL: https://github.com/tenderlove/zruby\nComments URL: https://news.ycombinator.com/item?id=50906148\nPoints: 41\n# Comments: 3\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-15 15:31:05",
+      "timestamp": 1797348665
+    },
+    {
+      "id": "1de5ef95c004",
+      "title": "Ask HN: How do I stop getting dumber",
+      "link": "https://news.ycombinator.com/item?id=50906074",
+      "summary": "\nI'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find my",
+      "source": "Hacker News",
+      "category": "product",
+      "lang": "en",
+      "published": "2026-12-15 15:26:14",
+      "timestamp": 1797348374
+    },
+    {
+      "id": "d569fbf6b2bf",
+      "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+      "link": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "summary": "\nArticle URL: https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf\nComments URL: https://news.ycombinator.com/item?id=50905945\nPoints: 10\n# Comments: 6\n",
+      "source": "Hacker News",
+      "category": "product",
+      "lang": "en",
+      "published": "2026-12-15 15:15:41",
+      "timestamp": 1797347741
+    },
+    {
+      "id": "0506688ba345",
+      "title": "Perplexity: The Browser in the Agent API",
+      "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "summary": "\nArticle URL: https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api\nComments URL: https://news.ycombinator.com/item?id=50905922\nPoints: 56\n# Comments: 29\n",
+      "source": "Hacker News",
+      "category": "product",
+      "lang": "en",
+      "published": "2026-12-15 15:13:59",
+      "timestamp": 1797347639
+    },
+    {
+      "id": "c77493db0bad",
+      "title": "This Weight Does Not Spark Joy",
+      "link": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+      "summary": "\nArticle URL: https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/\nComments URL: https://news.ycombinator.com/item?id=50905672\nPoints: 52\n# Comments: 4\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-15 14:54:02",
+      "timestamp": 1797346442
+    },
+    {
+      "id": "950ce7a27302",
+      "title": "A Programmable Firewall for Linux",
+      "link": "https://pfw.sh/",
+      "summary": "\nArticle URL: https://pfw.sh/\nComments URL: https://news.ycombinator.com/item?id=50905670\nPoints: 19\n# Comments: 1\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-15 14:53:59",
+      "timestamp": 1797346439
+    },
+    {
+      "id": "c6d678e2a076",
+      "title": "Go Contributions in the LLM Era",
+      "link": "https://go.dev/blog/llm-era",
+      "summary": "\nArticle URL: https://go.dev/blog/llm-era\nComments URL: https://news.ycombinator.com/item?id=50905666\nPoints: 49\n# Comments: 0\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-15 14:53:47",
+      "timestamp": 1797346427
+    },
+    {
+      "id": "98a61a5a4164",
+      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+      "link": "https://www.qbitai.com/2026/12/517454.html",
+      "summary": "商汤SenseNova 6.9 Flash",
+      "source": "量子位",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-15 13:06:02",
+      "timestamp": 1797339962
+    },
+    {
+      "id": "99750a7988c2",
+      "title": "Principles of Loop Engineering",
+      "link": "https://jonathannen.com/principles-of-loop-engineering/",
+      "summary": "\nArticle URL: https://jonathannen.com/principles-of-loop-engineering/\nComments URL: https://news.ycombinator.com/item?id=50903585\nPoints: 385\n# Comments: 253\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-15 11:35:41",
+      "timestamp": 1797334541
+    },
+    {
+      "id": "d12555fcca52",
+      "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
+      "link": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
+      "summary": "\nArticle URL: https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/\nComments URL: https://news.ycombinator.com/item?id=50903429\nPoints: 81\n# Comments: 16\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-15 11:12:29",
+      "timestamp": 1797333149
+    },
+    {
+      "id": "9a7f7738e3d9",
+      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+      "link": "https://www.qbitai.com/2026/12/517395.html",
+      "summary": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
+      "source": "量子位",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-15 11:05:05",
+      "timestamp": 1797332705
+    },
+    {
+      "id": "6a6dfc850546",
+      "title": "国产超节点，“旗舰”来了！",
+      "link": "https://www.qbitai.com/2026/12/517388.html",
+      "summary": "单柜192卡全互连",
+      "source": "量子位",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-15 10:59:50",
+      "timestamp": 1797332390
+    },
+    {
+      "id": "6616ebeb9303",
+      "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+      "link": "https://www.qbitai.com/2026/12/517377.html",
+      "summary": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
+      "source": "量子位",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-15 09:41:45",
+      "timestamp": 1797327705
+    },
+    {
+      "id": "0914ec4ab117",
+      "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
+      "link": "https://sspai.com/post/120727",
+      "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文",
+      "source": "少数派",
+      "category": "case",
+      "lang": "zh",
+      "published": "2026-12-15 17:03:00",
+      "timestamp": 1797325380
+    },
+    {
+      "id": "da99bd621e8f",
+      "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+      "link": "https://www.qbitai.com/2026/12/517350.html",
+      "summary": "",
+      "source": "量子位",
+      "category": "product",
+      "lang": "zh",
+      "published": "2026-12-15 08:49:21",
+      "timestamp": 1797324561
+    },
+    {
+      "id": "3751328228f4",
+      "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
+      "link": "https://www.qbitai.com/2026/12/517336.html",
+      "summary": "真机闭环决策迈入亚秒级",
+      "source": "量子位",
+      "category": "product",
+      "lang": "zh",
+      "published": "2026-12-15 08:30:13",
+      "timestamp": 1797323413
+    },
+    {
+      "id": "bb4abccd47f0",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders",
+      "source": "MIT Tech Review",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-15 08:24:23",
+      "timestamp": 1797323063
+    },
+    {
+      "id": "9c58fc997db6",
+      "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
+      "link": "https://sspai.com/post/120587",
+      "summary": "如果你一直在等国行Apple智能上线，那么今天凌晨推送的iOS27.3，可能是今年下半年最值得你关注的一次系统更新。除了国行Apple智能终于落地，在iOS27.2测试期间短暂露面又被撤回的新版健康A ...查看全文",
+      "source": "少数派",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-15 15:37:45",
+      "timestamp": 1797320265
+    },
+    {
+      "id": "b31ddc295bb7",
+      "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
+      "link": "https://www.qbitai.com/2026/12/517305.html",
+      "summary": "给出AI走出手机的新方向",
+      "source": "量子位",
+      "category": "product",
+      "lang": "zh",
+      "published": "2026-12-15 05:58:57",
+      "timestamp": 1797314337
+    },
+    {
+      "id": "3a23f9b8805f",
+      "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
+      "link": "https://www.qbitai.com/2026/12/517293.html",
+      "summary": "Param3DBench：面向编程智能体的参数化三维资产评测体系",
+      "source": "量子位",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-15 04:17:01",
+      "timestamp": 1797308221
+    },
+    {
+      "id": "bef54a2572ee",
+      "title": "这个跨年夜，来贵阳和科技一起过节",
+      "link": "https://sspai.com/post/120730",
+      "summary": "今年年末，由贵阳阿云朵仓（AYDC）发起，少数派、节庆系统设计团队nńñ、舞台现场体验设计团队「响AHEM」联合共创2026–2027跨年企划「盛筵将至FEASTINCOMING」。这次聚会你不会看到 ...查看全文",
+      "source": "少数派",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-15 11:57:18",
+      "timestamp": 1797307038
+    },
+    {
+      "id": "ae3d8c4b58b0",
+      "title": "国行 Apple 智能正式发布：这些功能已经准备好",
+      "link": "https://sspai.com/post/118404",
+      "summary": "iOS 27.3 Beta 带来了姗姗来迟的国行版 Apple 智能，这些细节你值得了解。查看全文",
+      "source": "少数派",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-15 10:45:02",
+      "timestamp": 1797302702
+    },
+    {
+      "id": "91343fa6273b",
+      "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
+      "link": "https://www.qbitai.com/2026/12/517263.html",
+      "summary": "AI动作戏迈入专业影视级",
+      "source": "量子位",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-15 01:58:15",
+      "timestamp": 1797299895
+    },
+    {
+      "id": "5dfd82c65f9e",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "summary": "\nArticle URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/\nComments URL: https://news.ycombinator.com/item?id=50899404\nPoints: 844\n# Comments: 399\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-15 00:41:50",
+      "timestamp": 1797295310
+    },
+    {
+      "id": "e87cadc583db",
+      "title": "派早报：vivo 发布 vivo S70 系列新机等",
+      "link": "https://sspai.com/post/120722",
+      "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章不靠摆拍留住氛围，vivoS70旗舰版 ...查看全文",
+      "source": "少数派",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-15 08:20:30",
+      "timestamp": 1797294030
+    },
+    {
+      "id": "8df482f1fbfc",
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "link": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "summary": "\nArticle URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/\nComments URL: https://news.ycombinator.com/item?id=50897197\nPoints: 297\n# Comments: 73\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-14 21:12:33",
+      "timestamp": 1797282753
+    },
+    {
+      "id": "c0aabefce92e",
+      "title": "We might be easier to clone than we think",
+      "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New",
+      "source": "MIT Tech Review",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-14 18:07:49",
+      "timestamp": 1797271669
     },
     {
       "id": "90cca40126be",
@@ -57,17 +431,6 @@
       "timestamp": 1797235966
     },
     {
-      "id": "fa061f2f271e",
-      "title": "TortillaGit: TortoiseGit for Everyone!",
-      "link": "https://tortillagit.org",
-      "summary": "\nArticle URL: https://tortillagit.org\nComments URL: https://news.ycombinator.com/item?id=50885546\nPoints: 43\n# Comments: 60\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-14 05:10:43",
-      "timestamp": 1797225043
-    },
-    {
       "id": "52533a322aad",
       "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
       "link": "https://sspai.com/post/120610",
@@ -77,28 +440,6 @@
       "lang": "zh",
       "published": "2026-12-14 10:00:14",
       "timestamp": 1797213614
-    },
-    {
-      "id": "e9278a2b3d7d",
-      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
-      "link": "https://colo.to/vtv.html",
-      "summary": "\nArticle URL: https://colo.to/vtv.html\nComments URL: https://news.ycombinator.com/item?id=50883499\nPoints: 93\n# Comments: 13\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-14 00:45:48",
-      "timestamp": 1797209148
-    },
-    {
-      "id": "c016cf1adc4a",
-      "title": "Be sure to clean up your SPF records when moving hosts",
-      "link": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
-      "summary": "\nArticle URL: https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/\nComments URL: https://news.ycombinator.com/item?id=50883376\nPoints: 103\n# Comments: 31\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-14 00:33:06",
-      "timestamp": 1797208386
     },
     {
       "id": "67405db8cf63",
@@ -112,237 +453,6 @@
       "timestamp": 1797204704
     },
     {
-      "id": "5c2505d56e38",
-      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
-      "link": "https://vurt.org/articles/leaving-canonical/",
-      "summary": "\nArticle URL: https://vurt.org/articles/leaving-canonical/\nComments URL: https://news.ycombinator.com/item?id=50882876\nPoints: 503\n# Comments: 123\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-13 23:31:19",
-      "timestamp": 1797204679
-    },
-    {
-      "id": "f95dff6cfa46",
-      "title": "Native macOS on OnePlus Pad 2 Pro",
-      "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
-      "summary": "\nArticle URL: https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md\nComments URL: https://news.ycombinator.com/item?id=50881180\nPoints: 201\n# Comments: 89\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-13 21:00:41",
-      "timestamp": 1797195641
-    },
-    {
-      "id": "83238f6830c3",
-      "title": "Bild AI (YC W25) Is a Founding Product Engineer",
-      "link": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
-      "summary": "\nArticle URL: https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036\nComments URL: https://news.ycombinator.com/item?id=50881178\nPoints: 0\n# Comments: 0\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-13 21:00:31",
-      "timestamp": 1797195631
-    },
-    {
-      "id": "e91b9c9a3c96",
-      "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
-      "link": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
-      "summary": "\nArticle URL: https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/\nComments URL: https://news.ycombinator.com/item?id=50880582\nPoints: 123\n# Comments: 113\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-13 20:14:45",
-      "timestamp": 1797192885
-    },
-    {
-      "id": "7f5ba17f6247",
-      "title": "Ask HN: What are you working on? (December 2026)",
-      "link": "https://news.ycombinator.com/item?id=50880426",
-      "summary": "\nWhat are you working on? What have you been curious about lately?\n\nComments URL: https://news.ycombinator.com/item?id=50880426\nPoints: 309\n# Comments: 1015\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-13 19:58:37",
-      "timestamp": 1797191917
-    },
-    {
-      "id": "0f5f9b717bbb",
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "link": "https://gravitylinux.org/blog/m4-release/",
-      "summary": "\nArticle URL: https://gravitylinux.org/blog/m4-release/\nComments URL: https://news.ycombinator.com/item?id=50880229\nPoints: 590\n# Comments: 272\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-13 19:39:58",
-      "timestamp": 1797190798
-    },
-    {
-      "id": "b6d1b8fbd5a9",
-      "title": "Google Fi adds Verizon as a second 5G network",
-      "link": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
-      "summary": "\nhttps://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_n...https://arstechnica.com/google/2026/11/google-fi-adds-suppor...\n\nComments URL: https://news.ycombinator.com/item?id=50879762\nPoints: 251\n# Comments: 177\n",
-      "source": "Hacker News",
-      "category": "product",
-      "lang": "en",
-      "published": "2026-12-13 18:56:23",
-      "timestamp": 1797188183
-    },
-    {
-      "id": "3c54d3f51e84",
-      "title": "Rust Needs to Decentralize",
-      "link": "https://jyn.dev/rust-needs-to-decentralize/",
-      "summary": "\nArticle URL: https://jyn.dev/rust-needs-to-decentralize/\nComments URL: https://news.ycombinator.com/item?id=50877748\nPoints: 244\n# Comments: 155\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-13 15:46:35",
-      "timestamp": 1797176795
-    },
-    {
-      "id": "adc924aa734d",
-      "title": "2026年度AI十大趋势发布｜量子位智库",
-      "link": "https://www.qbitai.com/2026/12/516918.html",
-      "summary": "如何组织智能成为关键命题",
-      "source": "量子位",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-13 14:40:54",
-      "timestamp": 1797172854
-    },
-    {
-      "id": "1c79e9c9d8fb",
-      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
-      "link": "https://www.qbitai.com/2026/12/516805.html",
-      "summary": "量子计算将以“双指数规律”增长",
-      "source": "量子位",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-13 14:35:32",
-      "timestamp": 1797172532
-    },
-    {
-      "id": "fc62439a6757",
-      "title": "First steps on a new server",
-      "link": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-      "summary": "\nArticle URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/\nComments URL: https://news.ycombinator.com/item?id=50876802\nPoints: 562\n# Comments: 260\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-13 14:28:14",
-      "timestamp": 1797172094
-    },
-    {
-      "id": "8c980b8c6861",
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-      "summary": "\nArticle URL: https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md\nComments URL: https://news.ycombinator.com/item?id=50876782\nPoints: 307\n# Comments: 42\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-13 14:26:20",
-      "timestamp": 1797171980
-    },
-    {
-      "id": "5ca24af499f4",
-      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-      "link": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-      "summary": "\nArticle URL: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/\nComments URL: https://news.ycombinator.com/item?id=50876644\nPoints: 385\n# Comments: 153\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-13 14:14:38",
-      "timestamp": 1797171278
-    },
-    {
-      "id": "fb09097ed68c",
-      "title": "Ask HN: Best podcasts of 2026?",
-      "link": "https://news.ycombinator.com/item?id=50876124",
-      "summary": "\nFor me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll’s Mindscape - Cheeky Pint\n\nComments URL: https://news.ycombinator.com/item?id=50876124\nPoints: 374\n# Comments: 429\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-13 13:22:22",
-      "timestamp": 1797168142
-    },
-    {
-      "id": "393a41330a70",
-      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
-      "link": "https://www.qbitai.com/2026/12/516849.html",
-      "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
-      "source": "量子位",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-13 06:52:53",
-      "timestamp": 1797144773
-    },
-    {
-      "id": "a59f5700ef6c",
-      "title": "OpenAI证明π与e代数独立，只用21页",
-      "link": "https://www.qbitai.com/2026/12/516837.html",
-      "summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
-      "source": "量子位",
-      "category": "product",
-      "lang": "zh",
-      "published": "2026-12-13 06:30:06",
-      "timestamp": 1797143406
-    },
-    {
-      "id": "ba09dc572780",
-      "title": "A guide through civil court for people who show up alone",
-      "link": "https://free.law/justice-initiatives/litigant-portal/",
-      "summary": "\nArticle URL: https://free.law/justice-initiatives/litigant-portal/\nComments URL: https://news.ycombinator.com/item?id=50872748\nPoints: 186\n# Comments: 54\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-13 04:08:35",
-      "timestamp": 1797134915
-    },
-    {
-      "id": "690265ccafaa",
-      "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
-      "link": "https://www.qbitai.com/2026/12/516815.html",
-      "summary": "“AI时代的奈飞正在冉冉升起”",
-      "source": "量子位",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-13 04:00:17",
-      "timestamp": 1797134417
-    },
-    {
-      "id": "83c8e709a51e",
-      "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
-      "link": "https://www.qbitai.com/2026/12/516751.html",
-      "summary": "数学家已验证",
-      "source": "量子位",
-      "category": "product",
-      "lang": "zh",
-      "published": "2026-12-13 03:54:26",
-      "timestamp": 1797134066
-    },
-    {
-      "id": "549763024d21",
-      "title": "Opus and Sonnet keep breaking written rules in skills",
-      "link": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
-      "summary": "\nArticle URL: https://ajaychavda.com/blog/turn-off-superpowers-frontier-models\nComments URL: https://news.ycombinator.com/item?id=50872677\nPoints: 234\n# Comments: 170\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-13 03:53:26",
-      "timestamp": 1797134006
-    },
-    {
-      "id": "0ab6cb3e6d1b",
-      "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
-      "link": "https://www.qbitai.com/2026/12/516739.html",
-      "summary": "奥特曼：OpenAI彻底回来了",
-      "source": "量子位",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-13 03:52:06",
-      "timestamp": 1797133926
-    },
-    {
       "id": "e96843e808fa",
       "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
       "link": "https://sspai.com/post/118271",
@@ -354,72 +464,6 @@
       "timestamp": 1797130126
     },
     {
-      "id": "6366c43260b1",
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-      "summary": "\nArticle URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/\nComments URL: https://news.ycombinator.com/item?id=50869724\nPoints: 631\n# Comments: 206\n",
-      "source": "Hacker News",
-      "category": "product",
-      "lang": "en",
-      "published": "2026-12-12 21:18:38",
-      "timestamp": 1797110318
-    },
-    {
-      "id": "431b1bfaf776",
-      "title": "如何看待可穿戴设备给出的健康建议？",
-      "link": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
-      "summary": "自从6年前入手第一个Fitbit，可穿戴设备已经变成了我生活中不可缺少的一部分。从最开始只是运动的时候每天戴，到现在两三个设备双管齐下，「能实时观测身体数据」这件事总让能让我安心。今年最让我期待的新玩 ...查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文。",
-      "source": "少数派",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-12 15:53:54",
-      "timestamp": 1797062034
-    },
-    {
-      "id": "1dee7d2b2b4a",
-      "title": "Qwen-SVG离大谱，连声音都能Coding了",
-      "link": "https://www.qbitai.com/2026/12/516721.html",
-      "summary": "纯代码Coding出有声视频",
-      "source": "量子位",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-12 06:51:10",
-      "timestamp": 1797058270
-    },
-    {
-      "id": "f4a440969318",
-      "title": "2026 全球主流 AI 大模型实测盘点",
-      "link": "https://sspai.com/post/120297",
-      "summary": "从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？查看全文",
-      "source": "少数派",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-12 14:40:34",
-      "timestamp": 1797057634
-    },
-    {
-      "id": "1b78555461af",
-      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
-      "link": "https://www.qbitai.com/2026/12/516713.html",
-      "summary": "机器人必须及时应对变化",
-      "source": "量子位",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-12 04:21:43",
-      "timestamp": 1797049303
-    },
-    {
-      "id": "e88467d91449",
-      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
-      "link": "https://www.qbitai.com/2026/12/516705.html",
-      "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
-      "source": "量子位",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-12 02:52:20",
-      "timestamp": 1797043940
-    },
-    {
       "id": "04adacb3cf3d",
       "title": "Why dim software factories are the way forward",
       "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
@@ -429,39 +473,6 @@
       "lang": "en",
       "published": "2026-12-11 18:23:07",
       "timestamp": 1797013387
-    },
-    {
-      "id": "c48658798623",
-      "title": "本周看什么 | 最近值得一看的 11 部作品",
-      "link": "https://sspai.com/post/120420",
-      "summary": "☕️TL;DR近期佳作推荐：[韩剧]第二个信号、[电影]目击者约瑟芬、[电影]悲惨世界、[英剧]斯特莱克探案集：奔跑的坟墓、[美剧]伦敦只有谋杀、[英剧]账单全包、[电影]蚊子杯：最后一役、[电影]荒 ...查看全文",
-      "source": "少数派",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-11 18:43:13",
-      "timestamp": 1796985793
-    },
-    {
-      "id": "a7d0cbf0cb6b",
-      "title": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
-      "link": "https://sspai.com/post/84834",
-      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
-      "source": "少数派",
-      "category": "case",
-      "lang": "zh",
-      "published": "2026-12-11 15:00:36",
-      "timestamp": 1796972436
-    },
-    {
-      "id": "c96b8d9fe5dc",
-      "title": "AI 时代，孩子还需要培养阅读能力吗？",
-      "link": "https://sspai.com/post/118462",
-      "summary": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。查看全文",
-      "source": "少数派",
-      "category": "knowledge",
-      "lang": "zh",
-      "published": "2026-12-11 10:45:51",
-      "timestamp": 1796957151
     },
     {
       "id": "9659a794e124",
@@ -528,28 +539,6 @@
       "lang": "en",
       "published": "2026-12-03 14:00:00",
       "timestamp": 1796306400
-    },
-    {
-      "id": "a1f0edac1513",
-      "title": "Building for two complementary modes of AI work",
-      "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an",
-      "source": "MIT Tech Review",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-03 14:00:00",
-      "timestamp": 1796306400
-    },
-    {
-      "id": "85c768659146",
-      "title": "Building the next cognitive network",
-      "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti",
-      "source": "MIT Tech Review",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-01 15:00:00",
-      "timestamp": 1796137200
     }
   ]
 }
