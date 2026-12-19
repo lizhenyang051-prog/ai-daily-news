@@ -1,16 +1,324 @@
 {
-  "updated_at": "2026-12-18 03:42:11",
+  "updated_at": "2026-12-19 03:38:17",
   "articles": [
     {
-      "id": "86e1a060a969",
-      "title": "GCC, Clang and Rust string sorting is quadratically slow",
-      "link": "https://github.com/tczajka/slow-sort",
-      "summary": "\nArticle URL: https://github.com/tczajka/slow-sort\nComments URL: https://news.ycombinator.com/item?id=50946046\nPoints: 4\n# Comments: 1\n",
+      "id": "64ff05e76963",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "summary": "\nArticle URL: https://weirdware.io/aurora/cyberpunk-performance.html\nComments URL: https://news.ycombinator.com/item?id=50960211\nPoints: 62\n# Comments: 35\n",
       "source": "Hacker News",
       "category": "tool",
       "lang": "en",
-      "published": "2026-12-18 02:14:33",
-      "timestamp": 1797560073
+      "published": "2026-12-19 01:31:44",
+      "timestamp": 1797643904
+    },
+    {
+      "id": "d75e7548b24d",
+      "title": "Muse Video 2",
+      "link": "https://dev.meta.ai/models/muse-video",
+      "summary": "\nArticle URL: https://dev.meta.ai/models/muse-video\nComments URL: https://news.ycombinator.com/item?id=50960160\nPoints: 52\n# Comments: 32\n",
+      "source": "Hacker News",
+      "category": "product",
+      "lang": "en",
+      "published": "2026-12-19 01:23:13",
+      "timestamp": 1797643393
+    },
+    {
+      "id": "9c13ba04c01a",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "summary": "\nArticle URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/\nComments URL: https://news.ycombinator.com/item?id=50958822\nPoints: 312\n# Comments: 75\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-18 23:17:24",
+      "timestamp": 1797635844
+    },
+    {
+      "id": "0673f79d733e",
+      "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+      "link": "https://arxiv.org/abs/2612.14168",
+      "summary": "\nArticle URL: https://arxiv.org/abs/2612.14168\nComments URL: https://news.ycombinator.com/item?id=50958793\nPoints: 20\n# Comments: 3\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-18 23:14:46",
+      "timestamp": 1797635686
+    },
+    {
+      "id": "f8bbd1880a0d",
+      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "link": "https://arxiv.org/abs/2612.28930",
+      "summary": "\nArticle URL: https://arxiv.org/abs/2612.28930\nComments URL: https://news.ycombinator.com/item?id=50958326\nPoints: 47\n# Comments: 2\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-18 22:32:29",
+      "timestamp": 1797633149
+    },
+    {
+      "id": "f6d0c51ddf5e",
+      "title": "Immich v4.0",
+      "link": "https://immich.app/blog/v4.0.0-release",
+      "summary": "\nArticle URL: https://immich.app/blog/v4.0.0-release\nComments URL: https://news.ycombinator.com/item?id=50957839\nPoints: 190\n# Comments: 74\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-18 21:51:46",
+      "timestamp": 1797630706
+    },
+    {
+      "id": "a3377077aedc",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "link": "https://portwatch-vi.xyz/",
+      "summary": "\nArticle URL: https://portwatch-vi.xyz/\nComments URL: https://news.ycombinator.com/item?id=50957790\nPoints: 268\n# Comments: 251\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-18 21:47:17",
+      "timestamp": 1797630437
+    },
+    {
+      "id": "b7fb6dd9fd05",
+      "title": "Muse Glimmer 1.5",
+      "link": "https://dev.meta.ai/models/muse-glimmer",
+      "summary": "\nhttps://huggingface.co/meta-models/Muse-Glimmer-1.5-30B\n\nComments URL: https://news.ycombinator.com/item?id=50957517\nPoints: 361\n# Comments: 113\n",
+      "source": "Hacker News",
+      "category": "product",
+      "lang": "en",
+      "published": "2026-12-18 21:24:54",
+      "timestamp": 1797629094
+    },
+    {
+      "id": "311bd43986f9",
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "summary": "\nArticle URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key\nComments URL: https://news.ycombinator.com/item?id=50957204\nPoints: 199\n# Comments: 77\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-18 20:56:56",
+      "timestamp": 1797627416
+    },
+    {
+      "id": "0c98a8b93eb3",
+      "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
+      "link": "https://subjective.work/blog/piskuit/en.html",
+      "summary": "\nArticle URL: https://subjective.work/blog/piskuit/en.html\nComments URL: https://news.ycombinator.com/item?id=50957129\nPoints: 43\n# Comments: 2\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-18 20:51:03",
+      "timestamp": 1797627063
+    },
+    {
+      "id": "3d7785b85e93",
+      "title": "New versions of CockroachDB are going to be closed source",
+      "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "summary": "\nArticle URL: https://www.cockroachlabs.com/blog/source-code-protection/\nComments URL: https://news.ycombinator.com/item?id=50957123\nPoints: 248\n# Comments: 161\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-18 20:50:26",
+      "timestamp": 1797627026
+    },
+    {
+      "id": "d863f26a0a42",
+      "title": "Bongo Cat",
+      "link": "https://bongo.cat/",
+      "summary": "\nArticle URL: https://bongo.cat/\nComments URL: https://news.ycombinator.com/item?id=50956647\nPoints: 177\n# Comments: 27\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-18 20:06:49",
+      "timestamp": 1797624409
+    },
+    {
+      "id": "4aab2585d9c5",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "link": "https://github.com/V3sr/chonk.cpp",
+      "summary": "\nArticle URL: https://github.com/V3sr/chonk.cpp\nComments URL: https://news.ycombinator.com/item?id=50956530\nPoints: 226\n# Comments: 78\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-18 19:57:18",
+      "timestamp": 1797623838
+    },
+    {
+      "id": "70f29b81dc19",
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "summary": "\nArticle URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims\nComments URL: https://news.ycombinator.com/item?id=50955223\nPoints: 386\n# Comments: 73\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-18 18:20:59",
+      "timestamp": 1797618059
+    },
+    {
+      "id": "1f4840dee758",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "link": "https://project-elyx.github.io/ATor/",
+      "summary": "\nArticle URL: https://project-elyx.github.io/ATor/\nComments URL: https://news.ycombinator.com/item?id=50955002\nPoints: 933\n# Comments: 286\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-18 18:06:01",
+      "timestamp": 1797617161
+    },
+    {
+      "id": "611ad3f3bfe9",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "link": "https://github.com/emberian/swarmholler",
+      "summary": "\n\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal.When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and ",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-18 18:04:36",
+      "timestamp": 1797617076
+    },
+    {
+      "id": "429c79d7e211",
+      "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+      "link": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
+      "summary": "\nArticle URL: https://rohan.padhye.org/posts/peer-review-is-broken.html\nComments URL: https://news.ycombinator.com/item?id=50953837\nPoints: 108\n# Comments: 80\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-18 16:48:29",
+      "timestamp": 1797612509
+    },
+    {
+      "id": "e42ee6f18c66",
+      "title": "Gemini Helium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "summary": "\nArticle URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\nComments URL: https://news.ycombinator.com/item?id=50953587\nPoints: 633\n# Comments: 519\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-18 16:33:12",
+      "timestamp": 1797611592
+    },
+    {
+      "id": "59847762e07d",
+      "title": "Anthropic's Rattle Language",
+      "link": "https://github.com/anthropics/rattle",
+      "summary": "\nArticle URL: https://github.com/anthropics/rattle\nComments URL: https://news.ycombinator.com/item?id=50953345\nPoints: 593\n# Comments: 365\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-18 16:15:01",
+      "timestamp": 1797610501
+    },
+    {
+      "id": "2f2006679f76",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "summary": "\nArticle URL: https://openai.com/index/introducing-gpt-live-1-2/\nComments URL: https://news.ycombinator.com/item?id=50953208\nPoints: 412\n# Comments: 180\n",
+      "source": "Hacker News",
+      "category": "product",
+      "lang": "en",
+      "published": "2026-12-18 16:04:39",
+      "timestamp": 1797609879
+    },
+    {
+      "id": "2259e7a37010",
+      "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+      "link": "https://www.qbitai.com/2026/12/517984.html",
+      "summary": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
+      "source": "量子位",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-18 14:40:25",
+      "timestamp": 1797604825
+    },
+    {
+      "id": "815760ad3114",
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "link": "https://www.qbitai.com/2026/12/517972.html",
+      "summary": "大Bench理论是对的",
+      "source": "量子位",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-18 13:33:17",
+      "timestamp": 1797600797
+    },
+    {
+      "id": "701d47c46b37",
+      "title": "本周看什么 | 最近值得一看的 9 部作品",
+      "link": "https://sspai.com/post/120995",
+      "summary": "☕️TL;DR近期佳作推荐：[韩剧]梦响年代、[电影]沧海琴声、[电影]戴高乐之战：淬炼时代、[韩剧]好搭档2、[美剧]好女儿、[台剧]我们的蓝调时光、[英剧]我是海伦、[真人秀]钢铁女人团3、[综艺 ...查看全文",
+      "source": "少数派",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-18 17:41:08",
+      "timestamp": 1797586868
+    },
+    {
+      "id": "e4b79cdbeb3b",
+      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+      "link": "https://www.qbitai.com/2026/12/517873.html",
+      "summary": "",
+      "source": "量子位",
+      "category": "product",
+      "lang": "zh",
+      "published": "2026-12-18 09:38:37",
+      "timestamp": 1797586717
+    },
+    {
+      "id": "97147ffa3ff2",
+      "title": "对话陈安妮：搞破产了都要做仿生Agent",
+      "link": "https://www.qbitai.com/2026/12/517876.html",
+      "summary": "Livo要做仿生大脑。",
+      "source": "量子位",
+      "category": "product",
+      "lang": "zh",
+      "published": "2026-12-18 09:38:27",
+      "timestamp": 1797586707
+    },
+    {
+      "id": "06b8087494bd",
+      "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
+      "link": "https://sspai.com/prime/story/inside-release-notes-261218",
+      "summary": "iPhone13mini，现（拟）以Android提供考验小屏手机党诚意的时刻（又）到了。2022年，因为找不到合适的屏幕供应商，Pebble创始人EricMigicovsky提出的SmallAndr ...查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文。",
+      "source": "少数派",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-18 16:08:34",
+      "timestamp": 1797581314
+    },
+    {
+      "id": "275d3286519e",
+      "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+      "link": "https://sspai.com/post/119798",
+      "summary": "Lokey 是一款主打离线输入的 iOS 中文输入法，在尽可能还原原生键盘手感的同时，支持自定义词库、本地纠错和多种拼音输入方案。查看全文",
+      "source": "少数派",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-18 14:53:18",
+      "timestamp": 1797576798
+    },
+    {
+      "id": "844bb2b962f3",
+      "title": "11月音乐精选：听这6张专辑，开启新的缘分",
+      "link": "https://sspai.com/post/120946",
+      "summary": "编者注：2026年我们将重启少数派音乐推荐栏目FM3.14，特邀资深音乐从业者及爱好者为大家推荐优质的华语独立、流行音乐，今年我们也很荣幸邀请到老朋友飞傲，为本栏目冠名。飞傲目前拥有品牌以音乐发烧友为 ...查看全文",
+      "source": "少数派",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-18 10:48:49",
+      "timestamp": 1797562129
+    },
+    {
+      "id": "a438b26ba25c",
+      "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
+      "link": "https://www.qbitai.com/2026/12/517852.html",
+      "summary": "还能兼容92号汽油",
+      "source": "量子位",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-18 00:55:23",
+      "timestamp": 1797555323
     },
     {
       "id": "746e393dd064",
@@ -22,215 +330,6 @@
       "lang": "zh",
       "published": "2026-12-18 08:47:22",
       "timestamp": 1797554842
-    },
-    {
-      "id": "0e9afa905f6e",
-      "title": "Mathocalypse Tracker",
-      "link": "https://defensesindepth.bio/mathocalypse-tracker/",
-      "summary": "\nArticle URL: https://defensesindepth.bio/mathocalypse-tracker/\nComments URL: https://news.ycombinator.com/item?id=50945279\nPoints: 77\n# Comments: 57\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-18 00:33:39",
-      "timestamp": 1797554019
-    },
-    {
-      "id": "39c68432ddca",
-      "title": "Π1: Expanding the Horizon of Physical Autonomy",
-      "link": "https://www.pi.website/blog/pi1",
-      "summary": "\nArticle URL: https://www.pi.website/blog/pi1\nComments URL: https://news.ycombinator.com/item?id=50945268\nPoints: 59\n# Comments: 9\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-18 00:32:18",
-      "timestamp": 1797553938
-    },
-    {
-      "id": "9ed36a82f181",
-      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-      "link": "https://github.com/FedNazar/KittenRed",
-      "summary": "\nArticle URL: https://github.com/FedNazar/KittenRed\nComments URL: https://news.ycombinator.com/item?id=50944081\nPoints: 57\n# Comments: 16\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-17 22:46:15",
-      "timestamp": 1797547575
-    },
-    {
-      "id": "51aaf396b855",
-      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-      "link": "https://lukstei.com/dsh-plugins/",
-      "summary": "\nArticle URL: https://lukstei.com/dsh-plugins/\nComments URL: https://news.ycombinator.com/item?id=50943885\nPoints: 47\n# Comments: 6\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-17 22:30:17",
-      "timestamp": 1797546617
-    },
-    {
-      "id": "c5763d698cad",
-      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-      "link": "https://www.workatastartup.com/jobs/131519",
-      "summary": "\nArticle URL: https://www.workatastartup.com/jobs/131519\nComments URL: https://news.ycombinator.com/item?id=50942629\nPoints: 0\n# Comments: 0\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-17 21:00:10",
-      "timestamp": 1797541210
-    },
-    {
-      "id": "7ad0b61c9359",
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "summary": "\nhttps://cert.europa.eu/publications/security-advisories/2026...\n\nComments URL: https://news.ycombinator.com/item?id=50942394\nPoints: 299\n# Comments: 80\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-17 20:44:55",
-      "timestamp": 1797540295
-    },
-    {
-      "id": "66cb8e8ada6f",
-      "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "link": "https://blog.magnolia-ca.eu/hello/",
-      "summary": "\nArticle URL: https://blog.magnolia-ca.eu/hello/\nComments URL: https://news.ycombinator.com/item?id=50942178\nPoints: 195\n# Comments: 25\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-17 20:30:57",
-      "timestamp": 1797539457
-    },
-    {
-      "id": "10cc9c2560a7",
-      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-      "link": "https://whiteboard.build/",
-      "summary": "\nHello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1].Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down t",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-17 19:35:30",
-      "timestamp": 1797536130
-    },
-    {
-      "id": "a668e33ec2de",
-      "title": "Mojo v1.3.0",
-      "link": "https://mojolang.org/releases/v1.3.0/",
-      "summary": "\nArticle URL: https://mojolang.org/releases/v1.3.0/\nComments URL: https://news.ycombinator.com/item?id=50940786\nPoints: 113\n# Comments: 38\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-17 19:02:31",
-      "timestamp": 1797534151
-    },
-    {
-      "id": "e853b65aaa45",
-      "title": "Mistral 5 Nano and Flash",
-      "link": "https://mistral.ai/news/mistral-5/",
-      "summary": "\nArticle URL: https://mistral.ai/news/mistral-5/\nComments URL: https://news.ycombinator.com/item?id=50940325\nPoints: 1060\n# Comments: 295\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-17 18:33:57",
-      "timestamp": 1797532437
-    },
-    {
-      "id": "9906ab31c09e",
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "summary": "\nArticle URL: https://www.terra.security/blog/1leak-1password-autofill-leak\nComments URL: https://news.ycombinator.com/item?id=50939439\nPoints: 367\n# Comments: 183\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-17 17:43:42",
-      "timestamp": 1797529422
-    },
-    {
-      "id": "8b462224184f",
-      "title": "Go 1.28 Release Candidate is released",
-      "link": "https://go.dev/doc/go1.28",
-      "summary": "\nArticle URL: https://go.dev/doc/go1.28\nComments URL: https://news.ycombinator.com/item?id=50938897\nPoints: 177\n# Comments: 71\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-17 17:08:18",
-      "timestamp": 1797527298
-    },
-    {
-      "id": "c5abfe9e72a2",
-      "title": "Claude Conjectures",
-      "link": "https://www.anthropic.com/conjectures",
-      "summary": "\nArticle URL: https://www.anthropic.com/conjectures\nComments URL: https://news.ycombinator.com/item?id=50938868\nPoints: 519\n# Comments: 306\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-17 17:05:34",
-      "timestamp": 1797527134
-    },
-    {
-      "id": "dae9469a7680",
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "link": "https://opencode.ai/changelog/v2.6.0",
-      "summary": "\nArticle URL: https://opencode.ai/changelog/v2.6.0\nComments URL: https://news.ycombinator.com/item?id=50936753\nPoints: 839\n# Comments: 488\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-17 15:01:06",
-      "timestamp": 1797519666
-    },
-    {
-      "id": "d20768d7eb6b",
-      "title": "Bill C-22's passage is a generational mistake",
-      "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "summary": "\nSee also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s...Related ongoing threads:Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980Windscribe Is Leaving Canada - https://news.ycombinator.com/item?id=50926931",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-17 14:24:52",
-      "timestamp": 1797517492
-    },
-    {
-      "id": "1a25dc7ae986",
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "link": "https://news.ycombinator.com/item?id=50936177",
-      "summary": "\nHey,Long time lurker here.I simply don't know where to ask for advice.\nMy company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't w",
-      "source": "Hacker News",
-      "category": "product",
-      "lang": "en",
-      "published": "2026-12-17 14:24:41",
-      "timestamp": 1797517481
-    },
-    {
-      "id": "79298c6783a4",
-      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
-      "link": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-      "summary": "\nArticle URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp\nComments URL: https://news.ycombinator.com/item?id=50936130\nPoints: 228\n# Comments: 93\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-17 14:22:02",
-      "timestamp": 1797517322
-    },
-    {
-      "id": "6153f4c03c1b",
-      "title": "BX3D Engine for NES",
-      "link": "https://www.bxfoundry.com/bx3d/",
-      "summary": "\nhttps://x.com/benjedwards/status/2133306912720486587\n\nComments URL: https://news.ycombinator.com/item?id=50935913\nPoints: 130\n# Comments: 18\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-17 14:05:39",
-      "timestamp": 1797516339
-    },
-    {
-      "id": "570b2cb910e8",
-      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
-      "link": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
-      "summary": "\nArticle URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt\nComments URL: https://news.ycombinator.com/item?id=50934614\nPoints: 296\n# Comments: 312\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-17 12:12:01",
-      "timestamp": 1797509521
     },
     {
       "id": "e3079077b4a9",
@@ -277,17 +376,6 @@
       "timestamp": 1797501611
     },
     {
-      "id": "306843543ffb",
-      "title": "AIROB消费级四足机器人Brio首次公开亮相",
-      "link": "https://www.qbitai.com/2026/12/517780.html",
-      "summary": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
-      "source": "量子位",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-17 09:49:46",
-      "timestamp": 1797500986
-    },
-    {
       "id": "19a31e348bac",
       "title": "These 10 charts show what changed in AI in 2026",
       "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
@@ -297,17 +385,6 @@
       "lang": "en",
       "published": "2026-12-17 09:40:09",
       "timestamp": 1797500409
-    },
-    {
-      "id": "2182dffec868",
-      "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
-      "link": "https://www.qbitai.com/2026/12/517765.html",
-      "summary": "",
-      "source": "量子位",
-      "category": "product",
-      "lang": "zh",
-      "published": "2026-12-17 09:34:39",
-      "timestamp": 1797500079
     },
     {
       "id": "b97161e6f04c",
@@ -321,17 +398,6 @@
       "timestamp": 1797499085
     },
     {
-      "id": "16dd447e5832",
-      "title": "762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？",
-      "link": "https://www.qbitai.com/2026/12/517698.html",
-      "summary": "亚马逊云科技提出「纵深信任」",
-      "source": "量子位",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-17 07:50:00",
-      "timestamp": 1797493800
-    },
-    {
       "id": "7988c619d5bc",
       "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
       "link": "https://sspai.com/post/120090",
@@ -341,28 +407,6 @@
       "lang": "zh",
       "published": "2026-12-17 14:16:18",
       "timestamp": 1797488178
-    },
-    {
-      "id": "a9859330a152",
-      "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
-      "link": "https://www.qbitai.com/2026/12/517693.html",
-      "summary": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子",
-      "source": "量子位",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-17 06:04:03",
-      "timestamp": 1797487443
-    },
-    {
-      "id": "2f2f662fef62",
-      "title": "覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力",
-      "link": "https://www.qbitai.com/2026/12/517687.html",
-      "summary": "AI 搜索产品 AnySearch 宣布代码搜索能力全面升级",
-      "source": "量子位",
-      "category": "product",
-      "lang": "zh",
-      "published": "2026-12-17 05:39:59",
-      "timestamp": 1797485999
     },
     {
       "id": "6078ebad7198",
@@ -385,17 +429,6 @@
       "lang": "zh",
       "published": "2026-12-17 11:30:39",
       "timestamp": 1797478239
-    },
-    {
-      "id": "5a8b4c2353e5",
-      "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
-      "link": "https://www.qbitai.com/2026/12/517675.html",
-      "summary": "内部盲测显示，Hy Image3.5较上一代Hy Image3.5 preview综合能力提升超过30%",
-      "source": "量子位",
-      "category": "case",
-      "lang": "zh",
-      "published": "2026-12-17 03:24:00",
-      "timestamp": 1797477840
     },
     {
       "id": "a7cc9457eaa2",
@@ -440,39 +473,6 @@
       "lang": "en",
       "published": "2026-12-16 13:00:00",
       "timestamp": 1797426000
-    },
-    {
-      "id": "61bbd1d51d4a",
-      "title": "有关后量子加密，你值得了解的这些事",
-      "link": "https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
-      "summary": "在此前的《向后量子密码学的提前迁移》中，我们介绍了最近AI在数学研究上的进展，如何打乱了密码学界原本为应对量子计算而制定的迁移计划。本文中，我们继续这个话题，从一次具体的上网经历出发，聊聊这些变化和你 ...查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文。",
-      "source": "少数派",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-16 15:23:01",
-      "timestamp": 1797405781
-    },
-    {
-      "id": "9d0eada823f7",
-      "title": "在寒冷的冬天，来一碗热乎乎的汤面吧",
-      "link": "https://sspai.com/post/94969",
-      "summary": "希望每一个忙碌的人，都能在这碗朴素的味道中找到一丝慰藉，找到属于自己的幸福滋味。查看全文",
-      "source": "少数派",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-16 14:47:30",
-      "timestamp": 1797403650
-    },
-    {
-      "id": "c78af2e26cb3",
-      "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
-      "link": "https://sspai.com/post/118379",
-      "summary": "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。查看全文",
-      "source": "少数派",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-16 11:08:23",
-      "timestamp": 1797390503
     },
     {
       "id": "bb4abccd47f0",
