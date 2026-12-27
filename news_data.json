@@ -1,16 +1,269 @@
 {
-  "updated_at": "2026-12-26 04:18:31",
+  "updated_at": "2026-12-27 03:57:44",
   "articles": [
     {
-      "id": "782c7215b4ce",
-      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
-      "link": "https://mindstalk.net/vinge/vinge-sing.html",
-      "summary": "\nArticle URL: https://mindstalk.net/vinge/vinge-sing.html\nComments URL: https://news.ycombinator.com/item?id=51056536\nPoints: 3\n# Comments: 0\n",
+      "id": "3c8a35505d94",
+      "title": "Ask HN: How Would AI Smell?",
+      "link": "https://news.ycombinator.com/item?id=51069669",
+      "summary": "\nIf we're trying to achieve omnimodal ASI, how would it know what smells are in a room?Would a future model have an \"e-nose\" device? Are there any people who are working on this type of technology?\n\nComments URL: https://news.ycombinator.com/item?id=51069669\nPoints: 16\n# Comments: 27\n",
       "source": "Hacker News",
       "category": "tool",
       "lang": "en",
-      "published": "2026-12-26 02:23:44",
-      "timestamp": 1798251824
+      "published": "2026-12-27 02:48:26",
+      "timestamp": 1798339706
+    },
+    {
+      "id": "0e18e5f538dc",
+      "title": "Show HN: An ESP32 Car Gauge",
+      "link": "https://github.com/zhengnanli/round-gauge",
+      "summary": "\nArticle URL: https://github.com/zhengnanli/round-gauge\nComments URL: https://news.ycombinator.com/item?id=51069573\nPoints: 17\n# Comments: 4\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-27 02:35:48",
+      "timestamp": 1798338948
+    },
+    {
+      "id": "2b9faf41327f",
+      "title": "Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)",
+      "link": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "summary": "\nArticle URL: https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer\nComments URL: https://news.ycombinator.com/item?id=51069516\nPoints: 5\n# Comments: 0\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-27 02:28:47",
+      "timestamp": 1798338527
+    },
+    {
+      "id": "de289f09c7f8",
+      "title": "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
+      "link": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
+      "summary": "\nArticle URL: https://github.com/Pinchloaf/compute-on-demand-mainnet\nComments URL: https://news.ycombinator.com/item?id=51069464\nPoints: 5\n# Comments: 0\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-27 02:19:58",
+      "timestamp": 1798337998
+    },
+    {
+      "id": "6b83bef68769",
+      "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+      "link": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+      "summary": "\nArticle URL: https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/\nComments URL: https://news.ycombinator.com/item?id=51068653\nPoints: 60\n# Comments: 24\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-27 00:26:40",
+      "timestamp": 1798331200
+    },
+    {
+      "id": "cad7de396b4d",
+      "title": "The Art of the Holzhausen",
+      "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+      "summary": "\nArticle URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html\nComments URL: https://news.ycombinator.com/item?id=51068052\nPoints: 40\n# Comments: 8\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-26 23:19:56",
+      "timestamp": 1798327196
+    },
+    {
+      "id": "2716b6048184",
+      "title": "Reflections on Gandhi (1949)",
+      "link": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
+      "summary": "\nArticle URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/\nComments URL: https://news.ycombinator.com/item?id=51067022\nPoints: 43\n# Comments: 24\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-26 21:38:21",
+      "timestamp": 1798321101
+    },
+    {
+      "id": "c503c2be3c21",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "summary": "\nArticle URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b\nComments URL: https://news.ycombinator.com/item?id=51066798\nPoints: 136\n# Comments: 28\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-26 21:18:28",
+      "timestamp": 1798319908
+    },
+    {
+      "id": "218d69fafb0e",
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "link": "https://ukpirateradio.co.uk/",
+      "summary": "\nArticle URL: https://ukpirateradio.co.uk/\nComments URL: https://news.ycombinator.com/item?id=51066416\nPoints: 142\n# Comments: 41\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-26 20:44:20",
+      "timestamp": 1798317860
+    },
+    {
+      "id": "18f52695a59f",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "summary": "\nArticle URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/\nComments URL: https://news.ycombinator.com/item?id=51065904\nPoints: 31\n# Comments: 0\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-26 20:01:22",
+      "timestamp": 1798315282
+    },
+    {
+      "id": "16d3b08fbf13",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "summary": "\nArticle URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root\nComments URL: https://news.ycombinator.com/item?id=51063954\nPoints: 158\n# Comments: 75\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-26 17:35:31",
+      "timestamp": 1798306531
+    },
+    {
+      "id": "5a4f02437250",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "summary": "\nArticle URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap\nComments URL: https://news.ycombinator.com/item?id=51062875\nPoints: 844\n# Comments: 357\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-26 16:19:19",
+      "timestamp": 1798301959
+    },
+    {
+      "id": "d7943ced0742",
+      "title": "How BART Works",
+      "link": "https://gaissmai.github.io/bart/",
+      "summary": "\nArticle URL: https://gaissmai.github.io/bart/\nComments URL: https://news.ycombinator.com/item?id=51062572\nPoints: 17\n# Comments: 9\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-26 16:00:24",
+      "timestamp": 1798300824
+    },
+    {
+      "id": "4bcfb59c9781",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "link": "https://news.ycombinator.com/item?id=51061881",
+      "summary": "\nWe have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it.Every person that is part of a niche community or used to be the audience is no",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-26 15:10:46",
+      "timestamp": 1798297846
+    },
+    {
+      "id": "0557d2b757f1",
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "link": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "summary": "\nArticle URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology\nComments URL: https://news.ycombinator.com/item?id=51061657\nPoints: 305\n# Comments: 338\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-26 14:51:39",
+      "timestamp": 1798296699
+    },
+    {
+      "id": "1e0974f8b068",
+      "title": "Simpler, Faster, Alternative to Nix",
+      "link": "https://namios.dev/#",
+      "summary": "\nArticle URL: https://namios.dev/#\nComments URL: https://news.ycombinator.com/item?id=51060641\nPoints: 339\n# Comments: 173\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-26 13:08:10",
+      "timestamp": 1798290490
+    },
+    {
+      "id": "813ec2aeb39e",
+      "title": "London's facial recognition cameras blur the lines between security and privacy",
+      "link": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+      "summary": "\nArticle URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr\nComments URL: https://news.ycombinator.com/item?id=51059804\nPoints: 144\n# Comments: 160\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-26 11:10:31",
+      "timestamp": 1798283431
+    },
+    {
+      "id": "a79774f9edec",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "link": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "summary": "\nBest solution so far for configuring touch screens for Home Assistant -  easy and beautiful!Would anyone recommend another solution?\n\nComments URL: https://news.ycombinator.com/item?id=51059526\nPoints: 232\n# Comments: 64\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-26 10:26:18",
+      "timestamp": 1798280778
+    },
+    {
+      "id": "c64c38743c31",
+      "title": "Moonotype: A font that runs Lua",
+      "link": "https://moonotype.jross.dev/",
+      "summary": "\nArticle URL: https://moonotype.jross.dev/\nComments URL: https://news.ycombinator.com/item?id=51058779\nPoints: 89\n# Comments: 17\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-26 08:22:22",
+      "timestamp": 1798273342
+    },
+    {
+      "id": "ce8ca3debdbd",
+      "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+      "link": "https://www.qbitai.com/2026/12/519664.html",
+      "summary": "从精准归因到能力演进",
+      "source": "量子位",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-26 06:31:51",
+      "timestamp": 1798266711
+    },
+    {
+      "id": "6bfe95ebb971",
+      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "link": "https://www.qbitai.com/2026/12/519644.html",
+      "summary": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+      "source": "量子位",
+      "category": "vertical",
+      "lang": "zh",
+      "published": "2026-12-26 06:25:13",
+      "timestamp": 1798266313
+    },
+    {
+      "id": "490e6ad3a154",
+      "title": "千次才5元！DeepSeek开放图片搜索API",
+      "link": "https://www.qbitai.com/2026/12/519626.html",
+      "summary": "支持以文搜图、以图搜图及局部区域搜索。",
+      "source": "量子位",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-26 06:14:29",
+      "timestamp": 1798265669
+    },
+    {
+      "id": "5a39dd8b8e73",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "link": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "summary": "\nArticle URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/\nComments URL: https://news.ycombinator.com/item?id=51057952\nPoints: 188\n# Comments: 49\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-26 06:07:48",
+      "timestamp": 1798265268
+    },
+    {
+      "id": "6d2423bae4c7",
+      "title": "99 元，给新的一年留一点惊喜",
+      "link": "https://sspai.com/post/121563",
+      "summary": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。查看全文",
+      "source": "少数派",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-26 12:01:08",
+      "timestamp": 1798257668
     },
     {
       "id": "641c99ea9087",
@@ -24,17 +277,6 @@
       "timestamp": 1798250239
     },
     {
-      "id": "e249ecd2a10a",
-      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-      "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-      "summary": "\nArticle URL: https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6\nComments URL: https://news.ycombinator.com/item?id=51056347\nPoints: 73\n# Comments: 85\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-26 01:55:21",
-      "timestamp": 1798250121
-    },
-    {
       "id": "b246350500f5",
       "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
       "link": "https://www.qbitai.com/2026/12/519541.html",
@@ -46,17 +288,6 @@
       "timestamp": 1798250006
     },
     {
-      "id": "9bdaf1c25bea",
-      "title": "In-browser STM32 bare metal Arduino-like IDE",
-      "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
-      "summary": "\nArticle URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/\nComments URL: https://news.ycombinator.com/item?id=51056331\nPoints: 8\n# Comments: 0\n",
-      "source": "Hacker News",
-      "category": "product",
-      "lang": "en",
-      "published": "2026-12-26 01:53:14",
-      "timestamp": 1798249994
-    },
-    {
       "id": "5b11554d45a8",
       "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
       "link": "https://www.qbitai.com/2026/12/519504.html",
@@ -66,193 +297,6 @@
       "lang": "zh",
       "published": "2026-12-26 01:41:15",
       "timestamp": 1798249275
-    },
-    {
-      "id": "0fc67192c989",
-      "title": "Thin NbP wires outperform copper in computer chips",
-      "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-      "summary": "\nArticle URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/\nComments URL: https://news.ycombinator.com/item?id=51055742\nPoints: 19\n# Comments: 13\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-26 00:39:14",
-      "timestamp": 1798245554
-    },
-    {
-      "id": "a39cfeffa542",
-      "title": "Dolphin Progress Release 2612",
-      "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-      "summary": "\nArticle URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/\nComments URL: https://news.ycombinator.com/item?id=51055724\nPoints: 76\n# Comments: 15\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-26 00:37:41",
-      "timestamp": 1798245461
-    },
-    {
-      "id": "8dc80bc08d8a",
-      "title": "Bash is the only tool a coding agent needs",
-      "link": "https://ytimesy.com/blog/bash-only",
-      "summary": "\nArticle URL: https://ytimesy.com/blog/bash-only\nComments URL: https://news.ycombinator.com/item?id=51055600\nPoints: 84\n# Comments: 76\n",
-      "source": "Hacker News",
-      "category": "product",
-      "lang": "en",
-      "published": "2026-12-26 00:25:10",
-      "timestamp": 1798244710
-    },
-    {
-      "id": "b39569666161",
-      "title": "Hardening Neural Networks for Space",
-      "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-      "summary": "\nArticle URL: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/\nComments URL: https://news.ycombinator.com/item?id=51055548\nPoints: 26\n# Comments: 0\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-26 00:19:57",
-      "timestamp": 1798244397
-    },
-    {
-      "id": "aa6f3bb7ae8b",
-      "title": "Evil Attractor States in LLMs",
-      "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "summary": "\nArticle URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms\nComments URL: https://news.ycombinator.com/item?id=51054983\nPoints: 125\n# Comments: 69\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-25 23:17:07",
-      "timestamp": 1798240627
-    },
-    {
-      "id": "f8a0dea9de67",
-      "title": "150 Years of the Telephone",
-      "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
-      "summary": "\nArticle URL: https://spectrum.ieee.org/ieee-150-years-telephone\nComments URL: https://news.ycombinator.com/item?id=51054657\nPoints: 67\n# Comments: 19\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-25 22:34:07",
-      "timestamp": 1798238047
-    },
-    {
-      "id": "84fd4f48afb7",
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "link": "https://github.com/daedlock/hyperbox",
-      "summary": "\nArticle URL: https://github.com/daedlock/hyperbox\nComments URL: https://news.ycombinator.com/item?id=51053511\nPoints: 139\n# Comments: 71\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-25 20:26:59",
-      "timestamp": 1798230419
-    },
-    {
-      "id": "fc56d220e760",
-      "title": "I Built a Ruby Compiler",
-      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "summary": "\nArticle URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/\nComments URL: https://news.ycombinator.com/item?id=51053272\nPoints: 117\n# Comments: 65\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-25 20:05:39",
-      "timestamp": 1798229139
-    },
-    {
-      "id": "bfdd5ba6dc98",
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "summary": "\nArticle URL: https://twitter.com/_sholtodouglas/status/2136543791209455758\nComments URL: https://news.ycombinator.com/item?id=51053188\nPoints: 260\n# Comments: 146\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-25 19:58:31",
-      "timestamp": 1798228711
-    },
-    {
-      "id": "456acf49df60",
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "link": "https://news.ycombinator.com/item?id=51053147",
-      "summary": "\nOther book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read t",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-25 19:53:20",
-      "timestamp": 1798228400
-    },
-    {
-      "id": "1eb2f508726c",
-      "title": "Hy4.1 Flash",
-      "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-      "summary": "\nArticle URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash\nComments URL: https://news.ycombinator.com/item?id=51053113\nPoints: 130\n# Comments: 36\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-25 19:50:33",
-      "timestamp": 1798228233
-    },
-    {
-      "id": "e7d5efd343ac",
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "summary": "\nhttps://www.space.com/space-exploration/international-space-...\n\nComments URL: https://news.ycombinator.com/item?id=51052363\nPoints: 136\n# Comments: 12\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-25 18:32:19",
-      "timestamp": 1798223539
-    },
-    {
-      "id": "55be14fbdb0e",
-      "title": "Challenging projects every programmer should try (2019)",
-      "link": "https://austinhenley.com/blog/challengingprojects.html",
-      "summary": "\nArticle URL: https://austinhenley.com/blog/challengingprojects.html\nComments URL: https://news.ycombinator.com/item?id=51052301\nPoints: 150\n# Comments: 78\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-25 18:26:27",
-      "timestamp": 1798223187
-    },
-    {
-      "id": "52d107ee4817",
-      "title": "Freenet 1.0",
-      "link": "https://freenet.org/about/news/freenet-1-0/",
-      "summary": "\nArticle URL: https://freenet.org/about/news/freenet-1-0/\nComments URL: https://news.ycombinator.com/item?id=51052051\nPoints: 834\n# Comments: 280\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-25 18:01:56",
-      "timestamp": 1798221716
-    },
-    {
-      "id": "2fd63894d3dd",
-      "title": "World's largest telescope dome perform its first half-turn",
-      "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-      "summary": "\nArticle URL: https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912\nComments URL: https://news.ycombinator.com/item?id=51051998\nPoints: 99\n# Comments: 36\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-25 17:57:49",
-      "timestamp": 1798221469
-    },
-    {
-      "id": "a5281c2f26b6",
-      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-      "link": "https://github.com/italianconcerto/roguelm",
-      "summary": "\nArticle URL: https://github.com/italianconcerto/roguelm\nComments URL: https://news.ycombinator.com/item?id=51051890\nPoints: 73\n# Comments: 10\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-25 17:48:18",
-      "timestamp": 1798220898
-    },
-    {
-      "id": "7f058695fcb9",
-      "title": "Leonard Bernstein – What is a Melody? [video]",
-      "link": "https://www.youtube.com/watch?v=rytQgMhjh5I",
-      "summary": "\nArticle URL: https://www.youtube.com/watch?v=rytQgMhjh5I\nComments URL: https://news.ycombinator.com/item?id=51051835\nPoints: 75\n# Comments: 11\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-25 17:44:51",
-      "timestamp": 1798220691
     },
     {
       "id": "a0a32965516c",
@@ -308,39 +352,6 @@
       "lang": "zh",
       "published": "2026-12-25 15:00:00",
       "timestamp": 1798182000
-    },
-    {
-      "id": "432c6e6c610e",
-      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
-      "link": "https://www.qbitai.com/2026/12/519436.html",
-      "summary": "模型、MCP、Agent三大网关合一",
-      "source": "量子位",
-      "category": "product",
-      "lang": "zh",
-      "published": "2026-12-25 06:04:38",
-      "timestamp": 1798178678
-    },
-    {
-      "id": "9865c33d812b",
-      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
-      "link": "https://www.qbitai.com/2026/12/519396.html",
-      "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
-      "source": "量子位",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-25 03:44:33",
-      "timestamp": 1798170273
-    },
-    {
-      "id": "c73a5c2a3132",
-      "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
-      "link": "https://www.qbitai.com/2026/12/519374.html",
-      "summary": "方言也没问题",
-      "source": "量子位",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-25 03:37:53",
-      "timestamp": 1798169873
     },
     {
       "id": "dd3125ef4fe5",
@@ -451,17 +462,6 @@
       "lang": "zh",
       "published": "2026-12-23 17:31:30",
       "timestamp": 1798018290
-    },
-    {
-      "id": "9c9bd016c689",
-      "title": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
-      "link": "https://sspai.com/post/119597",
-      "summary": "从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。查看全文",
-      "source": "少数派",
-      "category": "vertical",
-      "lang": "zh",
-      "published": "2026-12-23 14:49:49",
-      "timestamp": 1798008589
     },
     {
       "id": "a94b0b1728e7",
