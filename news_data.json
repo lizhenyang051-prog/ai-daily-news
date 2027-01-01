@@ -1,6 +1,314 @@
 {
-  "updated_at": "2026-12-31 04:47:23",
+  "updated_at": "2027-01-01 05:02:44",
   "articles": [
+    {
+      "id": "13dd92ecca0c",
+      "title": "I, Robot – part 10: The Avoidable Conflict (2012)",
+      "link": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
+      "summary": "\nArticle URL: http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html\nComments URL: https://news.ycombinator.com/item?id=51142955\nPoints: 3\n# Comments: 0\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2027-01-01 04:39:29",
+      "timestamp": 1798778369
+    },
+    {
+      "id": "94346fd0127b",
+      "title": "The Joy of Kintsugi",
+      "link": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "summary": "\nArticle URL: https://www.autodidacts.io/the-joy-of-kintsugi/\nComments URL: https://news.ycombinator.com/item?id=51142878\nPoints: 9\n# Comments: 0\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2027-01-01 04:28:53",
+      "timestamp": 1798777733
+    },
+    {
+      "id": "44fe648df645",
+      "title": "The Rest Is Noise",
+      "link": "https://blog.coredump.cx/p/the-rest-is-noise",
+      "summary": "\nArticle URL: https://blog.coredump.cx/p/the-rest-is-noise\nComments URL: https://news.ycombinator.com/item?id=51141353\nPoints: 17\n# Comments: 1\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2027-01-01 01:23:40",
+      "timestamp": 1798766620
+    },
+    {
+      "id": "0998075449d2",
+      "title": "Keeping SSH keys off my laptop",
+      "link": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "summary": "\nArticle URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/\nComments URL: https://news.ycombinator.com/item?id=51141224\nPoints: 38\n# Comments: 6\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2027-01-01 01:13:03",
+      "timestamp": 1798765983
+    },
+    {
+      "id": "38bad9552df7",
+      "title": "The $25B Eigenvector (2006) [pdf]",
+      "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "summary": "\nArticle URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf\nComments URL: https://news.ycombinator.com/item?id=51140829\nPoints: 75\n# Comments: 28\n",
+      "source": "Hacker News",
+      "category": "product",
+      "lang": "en",
+      "published": "2027-01-01 00:33:49",
+      "timestamp": 1798763629
+    },
+    {
+      "id": "6fc795f559bf",
+      "title": "What do people do all day?",
+      "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+      "summary": "\nArticle URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/\nComments URL: https://news.ycombinator.com/item?id=51140369\nPoints: 287\n# Comments: 244\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-31 23:45:18",
+      "timestamp": 1798760718
+    },
+    {
+      "id": "ec61e5720673",
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "link": "https://news.ycombinator.com/item?id=51139671",
+      "summary": "\nSuddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md /",
+      "source": "Hacker News",
+      "category": "product",
+      "lang": "en",
+      "published": "2026-12-31 22:33:02",
+      "timestamp": 1798756382
+    },
+    {
+      "id": "f6799b98a62a",
+      "title": "Open Problems in History",
+      "link": "https://historyproblems.com/about",
+      "summary": "\nThe list is at https://historyproblems.com/\n\nComments URL: https://news.ycombinator.com/item?id=51139625\nPoints: 120\n# Comments: 39\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-31 22:28:34",
+      "timestamp": 1798756114
+    },
+    {
+      "id": "9795bdcda97c",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "summary": "\nArticle URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions\nComments URL: https://news.ycombinator.com/item?id=51139415\nPoints: 154\n# Comments: 116\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-31 22:05:10",
+      "timestamp": 1798754710
+    },
+    {
+      "id": "f7ca17197ca9",
+      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "link": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "summary": "\nArticle URL: https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf\nComments URL: https://news.ycombinator.com/item?id=51139410\nPoints: 35\n# Comments: 10\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-31 22:05:00",
+      "timestamp": 1798754700
+    },
+    {
+      "id": "64812fcd5c5f",
+      "title": "Ask HN: Good alternatives to Claude?",
+      "link": "https://news.ycombinator.com/item?id=51139409",
+      "summary": "\nOK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, w",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-31 22:05:00",
+      "timestamp": 1798754700
+    },
+    {
+      "id": "20fd2458a8a0",
+      "title": "Street names and numbers are coming to rural Canadian communities",
+      "link": "https://www.nytimes.com/2026/12/31/world/canada/rural-canada-street-names-numbers.html",
+      "summary": "\nhttps://archive.ph/utcpYhttps://unwall.app/www.nytimes.com/2026/12/31/world/canada/r...\n\nComments URL: https://news.ycombinator.com/item?id=51139332\nPoints: 7\n# Comments: 1\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-31 21:57:44",
+      "timestamp": 1798754264
+    },
+    {
+      "id": "32e37a4fd94f",
+      "title": "Fil-C Forks",
+      "link": "https://fil-c.org/forks",
+      "summary": "\nArticle URL: https://fil-c.org/forks\nComments URL: https://news.ycombinator.com/item?id=51139180\nPoints: 118\n# Comments: 4\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-31 21:41:33",
+      "timestamp": 1798753293
+    },
+    {
+      "id": "8a64d7fcbf51",
+      "title": "Squid reveal a different evolutionary route to complex nervous systems: study",
+      "link": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "summary": "\nArticle URL: https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/\nComments URL: https://news.ycombinator.com/item?id=51139122\nPoints: 16\n# Comments: 0\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-31 21:37:17",
+      "timestamp": 1798753037
+    },
+    {
+      "id": "c198472c0964",
+      "title": "Grok 5",
+      "link": "https://spacexsi.com/news/grok-5",
+      "summary": "\nArticle URL: https://spacexsi.com/news/grok-5\nComments URL: https://news.ycombinator.com/item?id=51138528\nPoints: 824\n# Comments: 597\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-31 20:43:39",
+      "timestamp": 1798749819
+    },
+    {
+      "id": "e5aa17a93a4e",
+      "title": "Humans will walk on the moon again before HS2 is finished",
+      "link": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "summary": "\nArticle URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished\nComments URL: https://news.ycombinator.com/item?id=51137603\nPoints: 70\n# Comments: 66\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-31 19:26:24",
+      "timestamp": 1798745184
+    },
+    {
+      "id": "8ed1de5d7709",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "link": "https://thelastshelf.org/",
+      "summary": "\nArticle URL: https://thelastshelf.org/\nComments URL: https://news.ycombinator.com/item?id=51137492\nPoints: 49\n# Comments: 1\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-31 19:19:02",
+      "timestamp": 1798744742
+    },
+    {
+      "id": "c99e962b8595",
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "link": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "summary": "\nhttps://x.com/Tesla/status/2138675713834365309\n\nComments URL: https://news.ycombinator.com/item?id=51137210\nPoints: 40\n# Comments: 17\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-31 19:00:02",
+      "timestamp": 1798743602
+    },
+    {
+      "id": "cd25372d1e9b",
+      "title": "Bliss lies on the other side of boredom",
+      "link": "https://www.henrikkarlsson.xyz/p/boredom",
+      "summary": "\nArticle URL: https://www.henrikkarlsson.xyz/p/boredom\nComments URL: https://news.ycombinator.com/item?id=51136895\nPoints: 17\n# Comments: 0\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-31 18:36:08",
+      "timestamp": 1798742168
+    },
+    {
+      "id": "af72c32310a8",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "link": "https://river.ai/river-1-base",
+      "summary": "\nhttps://x.com/river_ai_inc/status/2138699338805301254\n\nComments URL: https://news.ycombinator.com/item?id=51136885\nPoints: 698\n# Comments: 176\n",
+      "source": "Hacker News",
+      "category": "tool",
+      "lang": "en",
+      "published": "2026-12-31 18:35:42",
+      "timestamp": 1798742142
+    },
+    {
+      "id": "740e619fb2d0",
+      "title": "新玩意 258｜少数派的编辑们最近买了啥？",
+      "link": "https://sspai.com/post/122084",
+      "summary": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...查看全文",
+      "source": "少数派",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-31 18:29:45",
+      "timestamp": 1798712985
+    },
+    {
+      "id": "33519d7859fd",
+      "title": "这年头具身大模型的就业面，属实有点广了啊…",
+      "link": "https://www.qbitai.com/2026/12/520408.html",
+      "summary": "模型能力用于新的行业作业任务",
+      "source": "量子位",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-31 08:16:03",
+      "timestamp": 1798704963
+    },
+    {
+      "id": "d724ad7c7132",
+      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "link": "https://www.qbitai.com/2026/12/520409.html",
+      "summary": "「我们真是一群弱智。」",
+      "source": "量子位",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-31 08:08:17",
+      "timestamp": 1798704497
+    },
+    {
+      "id": "dbfbbb1cd8d8",
+      "title": "告别 2026，用这些数据回顾这一年",
+      "link": "https://sspai.com/post/121840",
+      "summary": "一起来看看你在这些数字载体上留下的痕迹吧。查看全文",
+      "source": "少数派",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-31 15:58:46",
+      "timestamp": 1798703926
+    },
+    {
+      "id": "419a23831cb0",
+      "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+      "link": "https://www.qbitai.com/2026/12/520392.html",
+      "summary": "唐诗、宋词、元曲、明清小说、AI短剧。",
+      "source": "量子位",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-31 07:51:19",
+      "timestamp": 1798703479
+    },
+    {
+      "id": "86a6f1a485de",
+      "title": "清华三兄弟：Skydive还需要更本质的创新",
+      "link": "https://www.qbitai.com/2026/12/520348.html",
+      "summary": "时空稀疏视觉大模型XeeAGI，面世了",
+      "source": "量子位",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-31 07:40:32",
+      "timestamp": 1798702832
+    },
+    {
+      "id": "190d392541aa",
+      "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+      "link": "https://www.qbitai.com/2026/12/520322.html",
+      "summary": "连10后都进命题组了",
+      "source": "量子位",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-31 06:30:02",
+      "timestamp": 1798698602
+    },
+    {
+      "id": "56474a09b7dd",
+      "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+      "link": "https://www.qbitai.com/2026/12/520306.html",
+      "summary": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
+      "source": "量子位",
+      "category": "tool",
+      "lang": "zh",
+      "published": "2026-12-31 05:21:39",
+      "timestamp": 1798694499
+    },
     {
       "id": "dbb81c089469",
       "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
@@ -35,28 +343,6 @@
       "timestamp": 1798686295
     },
     {
-      "id": "519db7d1b15e",
-      "title": "Computer, Please",
-      "link": "https://computerplease.dev/",
-      "summary": "\nArticle URL: https://computerplease.dev/\nComments URL: https://news.ycombinator.com/item?id=51127216\nPoints: 71\n# Comments: 31\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-31 01:19:32",
-      "timestamp": 1798679972
-    },
-    {
-      "id": "d7ebe40ea835",
-      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-      "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-      "summary": "\nArticle URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/\nComments URL: https://news.ycombinator.com/item?id=51127182\nPoints: 243\n# Comments: 63\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-31 01:14:32",
-      "timestamp": 1798679672
-    },
-    {
       "id": "c1e92072ba7b",
       "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
       "link": "https://sspai.com/post/121983",
@@ -66,193 +352,6 @@
       "lang": "zh",
       "published": "2026-12-31 08:41:56",
       "timestamp": 1798677716
-    },
-    {
-      "id": "0c06f4ff677a",
-      "title": "How to install Anubis on SteamOS",
-      "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-      "summary": "\nArticle URL: https://xeiaso.net/blog/2026/anubis-steam-deck/\nComments URL: https://news.ycombinator.com/item?id=51125868\nPoints: 74\n# Comments: 33\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-30 23:00:52",
-      "timestamp": 1798671652
-    },
-    {
-      "id": "9a6eff904d40",
-      "title": "NIST – Cryptographic Algorithm Transitions",
-      "link": "https://csrc.nist.gov/projects/crypto-transitions",
-      "summary": "\nArticle URL: https://csrc.nist.gov/projects/crypto-transitions\nComments URL: https://news.ycombinator.com/item?id=51125724\nPoints: 424\n# Comments: 262\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-30 22:47:32",
-      "timestamp": 1798670852
-    },
-    {
-      "id": "64895a04687d",
-      "title": "Running Windows NT on a PlayStation 2",
-      "link": "https://rgsilva.com/blog/ps2-nt/",
-      "summary": "\nArticle URL: https://rgsilva.com/blog/ps2-nt/\nComments URL: https://news.ycombinator.com/item?id=51125610\nPoints: 64\n# Comments: 40\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-30 22:37:27",
-      "timestamp": 1798670247
-    },
-    {
-      "id": "d69cc7cf3590",
-      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-      "link": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-      "summary": "\nArticle URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html\nComments URL: https://news.ycombinator.com/item?id=51125212\nPoints: 132\n# Comments: 42\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-30 22:09:49",
-      "timestamp": 1798668589
-    },
-    {
-      "id": "f69e0c0d93a2",
-      "title": "RSS is the modern web at a more sensible pace",
-      "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-      "summary": "\nArticle URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html\nComments URL: https://news.ycombinator.com/item?id=51123718\nPoints: 361\n# Comments: 137\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-30 20:12:23",
-      "timestamp": 1798661543
-    },
-    {
-      "id": "90d2fb21cc0e",
-      "title": "Terminal Graphics Kit",
-      "link": "https://www.tgk.dev/",
-      "summary": "\nArticle URL: https://www.tgk.dev/\nComments URL: https://news.ycombinator.com/item?id=51123381\nPoints: 135\n# Comments: 67\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-30 19:51:05",
-      "timestamp": 1798660265
-    },
-    {
-      "id": "6737b32d6ee8",
-      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
-      "link": "https://twitter.com/Scott_Helme/status/2138230239595503641",
-      "summary": "\nArticle URL: https://twitter.com/Scott_Helme/status/2138230239595503641\nComments URL: https://news.ycombinator.com/item?id=51122603\nPoints: 70\n# Comments: 24\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-30 18:58:40",
-      "timestamp": 1798657120
-    },
-    {
-      "id": "09fb14f15520",
-      "title": "SpaceX used Anthropic AI to train Grok",
-      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "summary": "\nhttps://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-...https://www.reuters.com/business/media-telecom/spacex-covert...\n\nComments URL: https://news.ycombinator.com/item?id=51121955\nPoints: 482\n# Comments: 396\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-30 18:09:34",
-      "timestamp": 1798654174
-    },
-    {
-      "id": "793576762ea8",
-      "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
-      "link": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-      "summary": "\nArticle URL: https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline\nComments URL: https://news.ycombinator.com/item?id=51121758\nPoints: 285\n# Comments: 234\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-30 17:52:33",
-      "timestamp": 1798653153
-    },
-    {
-      "id": "ed21d4b2ceda",
-      "title": "Down the USB-C rabbit hole",
-      "link": "https://chuck.is/usb-c/",
-      "summary": "\nArticle URL: https://chuck.is/usb-c/\nComments URL: https://news.ycombinator.com/item?id=51121362\nPoints: 362\n# Comments: 223\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-30 17:21:28",
-      "timestamp": 1798651288
-    },
-    {
-      "id": "8fef9a49d08e",
-      "title": "Ladybird is now available for Windows",
-      "link": "https://ladybird.org/posts/windows-alpha/",
-      "summary": "\nArticle URL: https://ladybird.org/posts/windows-alpha/\nComments URL: https://news.ycombinator.com/item?id=51120999\nPoints: 1009\n# Comments: 474\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-30 16:50:14",
-      "timestamp": 1798649414
-    },
-    {
-      "id": "f9816d18ec8d",
-      "title": "Vegetables are now half as nutritious than 60 years ago",
-      "link": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
-      "summary": "\nArticle URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html\nComments URL: https://news.ycombinator.com/item?id=51120890\nPoints: 246\n# Comments: 112\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-30 16:38:42",
-      "timestamp": 1798648722
-    },
-    {
-      "id": "c3dac793a82a",
-      "title": "How LLMs work, an intuitive and visual guide",
-      "link": "https://www.jonathanlhuang.com/llms/",
-      "summary": "\nArticle URL: https://www.jonathanlhuang.com/llms/\nComments URL: https://news.ycombinator.com/item?id=51120884\nPoints: 858\n# Comments: 184\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-30 16:38:29",
-      "timestamp": 1798648709
-    },
-    {
-      "id": "dcae5ac28039",
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "link": "https://github.com/xraymemory/shrooms.md",
-      "summary": "\nArticle URL: https://github.com/xraymemory/shrooms.md\nComments URL: https://news.ycombinator.com/item?id=51120843\nPoints: 457\n# Comments: 143\n",
-      "source": "Hacker News",
-      "category": "product",
-      "lang": "en",
-      "published": "2026-12-30 16:34:35",
-      "timestamp": 1798648475
-    },
-    {
-      "id": "eb750102bb0a",
-      "title": "Who gets the moon's radio spectrum?",
-      "link": "https://spectrum.ieee.org/moon-radio-spectrum",
-      "summary": "\nArticle URL: https://spectrum.ieee.org/moon-radio-spectrum\nComments URL: https://news.ycombinator.com/item?id=51119713\nPoints: 79\n# Comments: 56\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-30 15:06:49",
-      "timestamp": 1798643209
-    },
-    {
-      "id": "9fe4e8c40062",
-      "title": "Debunking the cats vs. snakes response time myth",
-      "link": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
-      "summary": "\nArticle URL: https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/\nComments URL: https://news.ycombinator.com/item?id=51119282\nPoints: 112\n# Comments: 88\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-30 14:28:52",
-      "timestamp": 1798640932
-    },
-    {
-      "id": "d9ad133fa191",
-      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-      "link": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-      "summary": "\nArticle URL: https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color\nComments URL: https://news.ycombinator.com/item?id=51118740\nPoints: 186\n# Comments: 53\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-30 13:37:33",
-      "timestamp": 1798637853
     },
     {
       "id": "4151e82948ee",
@@ -266,39 +365,6 @@
       "timestamp": 1798637526
     },
     {
-      "id": "7f06a0d8dbab",
-      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
-      "link": "https://www.qbitai.com/2026/12/520127.html",
-      "summary": "10余款新品齐发，开发者突破100万",
-      "source": "量子位",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-30 11:51:56",
-      "timestamp": 1798631516
-    },
-    {
-      "id": "90a3ab055287",
-      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-      "link": "https://www.qbitai.com/2026/12/520116.html",
-      "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
-      "source": "量子位",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-30 10:13:28",
-      "timestamp": 1798625608
-    },
-    {
-      "id": "294978ceb7d3",
-      "title": "Why I love Julia",
-      "link": "https://blog.ofdisorder.de/blogs/006.html",
-      "summary": "\nArticle URL: https://blog.ofdisorder.de/blogs/006.html\nComments URL: https://news.ycombinator.com/item?id=51116563\nPoints: 94\n# Comments: 37\n",
-      "source": "Hacker News",
-      "category": "tool",
-      "lang": "en",
-      "published": "2026-12-30 09:22:20",
-      "timestamp": 1798622540
-    },
-    {
       "id": "0d6952220e6c",
       "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
       "link": "https://sspai.com/post/121517",
@@ -310,28 +376,6 @@
       "timestamp": 1798621214
     },
     {
-      "id": "de64ce98c03f",
-      "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
-      "link": "https://www.qbitai.com/2026/12/520106.html",
-      "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
-      "source": "量子位",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-30 08:09:17",
-      "timestamp": 1798618157
-    },
-    {
-      "id": "8ffe514ba22d",
-      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
-      "link": "https://www.qbitai.com/2026/12/520099.html",
-      "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
-      "source": "量子位",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-30 07:52:09",
-      "timestamp": 1798617129
-    },
-    {
       "id": "a98e3a8f54bc",
       "title": "看什么·特别篇 | 为你的 2026 年度最佳颁个奖",
       "link": "https://sspai.com/post/121770",
@@ -341,28 +385,6 @@
       "lang": "zh",
       "published": "2026-12-30 15:00:00",
       "timestamp": 1798614000
-    },
-    {
-      "id": "866376d7537e",
-      "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
-      "link": "https://www.qbitai.com/2026/12/520088.html",
-      "summary": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
-      "source": "量子位",
-      "category": "case",
-      "lang": "zh",
-      "published": "2026-12-30 06:13:28",
-      "timestamp": 1798611208
-    },
-    {
-      "id": "bb9b5e2db9bf",
-      "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
-      "link": "https://www.qbitai.com/2026/12/520085.html",
-      "summary": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
-      "source": "量子位",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-30 06:06:28",
-      "timestamp": 1798610788
     },
     {
       "id": "0c4afe10add8",
@@ -387,17 +409,6 @@
       "timestamp": 1798596819
     },
     {
-      "id": "53cb7ac2cfb3",
-      "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
-      "link": "https://www.qbitai.com/2026/12/520070.html",
-      "summary": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
-      "source": "量子位",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-29 09:43:52",
-      "timestamp": 1798537432
-    },
-    {
       "id": "2880933efbd3",
       "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
       "link": "https://sspai.com/post/121846",
@@ -407,28 +418,6 @@
       "lang": "zh",
       "published": "2026-12-29 17:03:00",
       "timestamp": 1798534980
-    },
-    {
-      "id": "456a4ee3c730",
-      "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
-      "link": "https://sspai.com/post/121807",
-      "summary": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。查看全文",
-      "source": "少数派",
-      "category": "vertical",
-      "lang": "zh",
-      "published": "2026-12-29 14:23:05",
-      "timestamp": 1798525385
-    },
-    {
-      "id": "7d250b29d81c",
-      "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
-      "link": "https://sspai.com/post/120982",
-      "summary": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。查看全文",
-      "source": "少数派",
-      "category": "tool",
-      "lang": "zh",
-      "published": "2026-12-29 10:39:23",
-      "timestamp": 1798511963
     },
     {
       "id": "b1fe0b2b85d3",
